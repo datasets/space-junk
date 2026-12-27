@@ -1,47 +1,46 @@
 country,objects,fragments,dead_satellites,rocket_stages,parts
-United States,5629,3487,1029,542,571
-China,4532,3766,193,286,287
-Russia,3021,2017,347,429,228
+United States,5595,3487,995,542,571
+China,4529,3766,190,286,287
+Russia,3020,2017,346,429,228
 Soviet Union,2799,1055,984,560,200
-France,542,237,89,154,62
-Japan,187,15,96,43,33
+France,535,237,82,154,62
+Japan,186,15,95,43,33
 India,123,27,42,49,5
-European Space Agency,82,27,25,6,24
-United Kingdom,75,0,73,1,1
-Canada,47,6,32,0,9
+European Space Agency,81,27,24,6,24
 New Zealand,46,0,0,46,0
+Canada,44,6,29,0,9
 Germany,43,0,24,1,18
+United Kingdom,40,0,38,1,1
 Unknown,30,30,0,0,0
-Luxembourg,21,0,21,0,0
 South Korea,21,0,16,5,0
-Australia,19,0,17,0,2
 Italy,18,0,16,0,2
+Luxembourg,18,0,18,0,0
 Eumetsat (several countries),16,0,7,0,9
+Australia,15,0,13,0,2
 Indonesia,15,1,13,0,1
-Spain,15,0,15,0,0
-Brazil,14,0,14,0,0
-Mexico,13,0,11,0,2
+Brazil,13,0,13,0,0
 Sweden,12,0,11,0,1
 INTELSAT,11,11,0,0,0
-Hong Kong,10,0,10,0,0
-Netherlands,10,0,10,0,0
+Mexico,11,0,9,0,2
+Spain,11,0,11,0,0
 Saudi Arabia,10,0,10,0,0
 Arabsat (several countries),9,0,8,0,1
-Iran,9,2,4,3,0
+Hong Kong,8,0,8,0,0
+Iran,8,2,3,3,0
 NATO,7,0,7,0,0
-Norway,7,0,7,0,0
+Netherlands,7,0,7,0,0
 Taiwan,7,0,7,0,0
 Thailand,7,0,7,0,0
 Mongolia,6,0,6,0,0
+Norway,6,0,6,0,0
 Israel,5,0,5,0,0
 Malaysia,5,0,5,0,0
 Türkiye,5,0,5,0,0
 Argentina,4,0,4,0,0
-Cayman Is.,4,0,1,3,0
 Egypt,4,0,4,0,0
 Singapore,4,0,4,0,0
+Cayman Is.,3,0,0,3,0
 Denmark,3,0,3,0,0
-Gibraltar,3,0,3,0,0
 Pakistan,3,0,3,0,0
 Venezuela,3,0,3,0,0
 Algeria,2,0,2,0,0
@@ -61,6 +60,7 @@ Estonia,1,0,1,0,0
 Ethiopia,1,0,1,0,0
 European Union,1,0,1,0,0
 Finland,1,0,1,0,0
+Gibraltar,1,0,1,0,0
 Greece,1,0,1,0,0
 Kazakhstan,1,0,1,0,0
 Morocco,1,0,1,0,0
@@ -68,7 +68,6 @@ North Korea,1,0,0,1,0
 Peru,1,0,1,0,0
 Philippines,1,0,1,0,0
 Portugal,1,0,1,0,0
-Qatar,1,0,1,0,0
 Rascom (several countries),1,0,1,0,0
 Romania,1,0,1,0,0
 Rwanda,1,0,1,0,0

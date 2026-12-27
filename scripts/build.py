@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Every tracked piece of junk circling the Earth, from Jonathan McDowell's General Catalog of Artificial Space Objects (GCAT). Standard library only.
 
-python3 scripts/build.py                       fetch the current catalogue and the list of organisations, build data/
-python3 scripts/build.py CURRENT.tsv ORGS.tsv  use downloaded copies
+python3 scripts/build.py                       fetch the current catalogue, the list of organisations and the list of working satellites, build data/
+python3 scripts/build.py CURRENT.tsv ORGS.tsv ACTIVE.tsv  use downloaded copies
 """
 import collections, csv, datetime, re, sys, time, urllib.request
 from pathlib import Path
@@ -23,7 +23,7 @@ def fetch(path):
             if i == 4: raise
             time.sleep(15 * (i + 1))
 given = sys.argv[1:]
-cur, org = ([Path(p).read_bytes() for p in given] if len(given) == 2 else [fetch("derived/currentcat.tsv"), fetch("tables/orgs.tsv")])
+cur, org, act = ([Path(p).read_bytes() for p in given] if len(given) == 3 else [fetch("derived/currentcat.tsv"), fetch("tables/orgs.tsv"), fetch("derived/active.tsv")])
 def table(b):
     lines = b.decode("utf-8", "replace").split("\n"); head = lines[0].lstrip("#").split("\t")
     when = re.search(r"Updated (\d{4}) (\w{3}) +(\d+)", lines[1]); date = datetime.date(int(when[1]), MONTH[when[2]], int(when[3])).isoformat()
@@ -35,13 +35,14 @@ def country(code):
 num = lambda v: f"{float(v):g}" if re.fullmatch(r"-?\d+(\.\d+)?", v) else ""
 at = {r["JCAT"]: r for r in rows}; assert len(at) == len(rows)
 def broke(r):  # what a fragment came off, following "main debris" entries to the craft itself
-    p = at.get(r["Parent"]); return re.sub(r" (main )?debris$", "", p["Name"]) if p else ""
+    p = at.get(r["Parent"]); return re.sub(r" ((main|large) )?deb(ris)?$", "", p["Name"]) if p else ""
+working = {r["JCAT"] for r in table(act)[2]}; assert len(working) > 10000, len(working)
 junk = []
 for r in rows:
-    if r["ExpandedStatus"] != "In Earth orbit" or r["Active"] == "A": continue
-    d = re.match(r"(\d{4})(?: (\w{3}))?(?: +(\d+))?", r["LDate"]) or {1: "", 2: None, 3: None}; assert (d[1] or r["LDate"] == "-") and r["Type"][0] in KIND, r
+    if r["ExpandedStatus"] != "In Earth orbit" or r["Active"] == "A" or r["JCAT"] in working: continue
+    d = re.match(r"(\d{4})(?: (\w{3}))?(?: +(\d+))?", r["LDate"]) or {1: "", 2: None, 3: None}; assert (d[1] or r["LDate"] == "-"), r
     f = broke(r) if r["Type"][0] == "D" else ""
-    junk.append({"id": r["JCAT"], "name": r["Name"], "kind": KIND[r["Type"][0]], "broke_off": PLAIN.get(f, f), "country": country(r["State"]), "launch_date": f"{d[1]}-{MONTH[d[2]]:02}-{int(d[3]):02}" if d[2] and d[3] else "", "launch_year": d[1], "launch": "" if r["Piece"] == "-" else r["Piece"].rsplit(" ", 1)[0] if " " in r["Piece"] else re.sub(r"[A-Z]+$", "", r["Piece"]),
+    junk.append({"id": r["JCAT"], "name": r["Name"], "kind": KIND.get(r["Type"][0], "other"), "broke_off": PLAIN.get(f, f), "country": country(r["State"]), "launch_date": f"{d[1]}-{MONTH[d[2]]:02}-{int(d[3]):02}" if d[2] and d[3] else "", "launch_year": d[1], "launch": "" if r["Piece"] == "-" else r["Piece"].rsplit(" ", 1)[0] if " " in r["Piece"] else re.sub(r"[A-Z]+$", "", r["Piece"]),
                  "lowest_km": num(r["Perigee"]), "highest_km": num(r["Apogee"]), "tilt_degrees": num(r["Inc"])})
 assert len(junk) > 10000, len(junk)
 def write(file, rows):

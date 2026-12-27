@@ -73,7 +73,7 @@ A03610,Solar array restraint cable,part or cover,,United States,1983-04-11,1983,
 A03640,MSD-6 Insertion Motor,part or cover,,United States,1983-06-09,1983,1983-056,851,1363,63.43
 A03715,Solar array restraint cable,part or cover,,United States,1983-09-08,1983,1983-094,35157,35593,0.1
 A03788,MSD-7 Insertion Motor,part or cover,,United States,1984-02-05,1984,1984-012,1003,1213,63.44
-A03793,deb Ariane,fragment,Ariane H8 L7 main deb,France,1983-10-19,1983,1983-105,168,21285,8.37
+A03793,deb Ariane,fragment,Ariane H8 L7,France,1983-10-19,1983,1983-105,168,21285,8.37
 A03829,DSP 12 Aperture Cover,part or cover,,United States,1984-04-14,1984,1984-037,35102,35781,14.47
 A03840,Solar array restraint cable,part or cover,,United States,1984-05-23,1984,1984-049,35564,36263,0.07
 A03874,GMS 3 VISSR Cover,part or cover,,Japan,1984-08-02,1984,1984-080,35782,35793,1.8
@@ -108,7 +108,7 @@ A04332,Sep Motor Cover,part or cover,,Soviet Union,1986-10-22,1986,1986-080,185,
 A04333,Sep Motor Cover,part or cover,,Soviet Union,1986-10-22,1986,1986-080,185,2600,64.88
 A04334,Sep Motor Cover,part or cover,,Soviet Union,1986-10-22,1986,1986-080,185,2600,64.88
 A04335,Sep Motor Cover,part or cover,,Soviet Union,1986-10-22,1986,1986-080,185,2600,64.88
-A04353,deb Ariane,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,766,846,98.58
+A04353,deb Ariane,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,766,846,98.58
 A04386,Kosmos-1818 DU,part or cover,,Soviet Union,1987-02-01,1987,1987-011,787,799,65
 A04396,GOES 7 VAS Cover,part or cover,,United States,1987-02-26,1987,1987-022,35579,36035,0.6
 A04414,MSD-9 Insertion Motor,part or cover,,United States,1987-05-15,1987,1987-043,955,1259,63.42
@@ -2954,7 +2954,7 @@ S11765,Kosmos-1174 main debris,dead satellite,,Soviet Union,1980-04-18,1980,1980
 S11778,deb Kosmos-1174,fragment,Kosmos-1174,Soviet Union,1980-04-18,1980,1980-030,605,1235,66.47
 S11783,Navstar 6,dead satellite,,United States,1980-04-26,1980,1980-032,18459,21400,61.77
 S11788,Kosmos-1176,dead satellite,,Soviet Union,1980-04-29,1980,1980-034,875,960,64.83
-S11792,deb Ariane L01?,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1966-096,395,21216,17.73
+S11792,deb Ariane L01?,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1966-096,395,21216,17.73
 S11803,Kosmos-1181,dead satellite,,Soviet Union,1980-05-20,1980,1980-039,967,1001,82.94
 S11804,Kosmos-3M 75-116 Stage 2,rocket stage,,Soviet Union,1980-05-20,1980,1980-039,961,990,82.94
 S11841,Gorizont,dead satellite,,Soviet Union,1980-06-14,1980,1980-049,36229,36277,6.74
@@ -4323,11 +4323,11 @@ S17105,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-05
 S17106,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-055,930,951,65.83
 S17107,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-055,840,889,65.82
 S17108,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-055,939,973,65.83
-S17117,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,634,722,98.18
-S17118,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,694,865,98.48
-S17121,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,733,809,98.31
+S17117,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,634,722,98.18
+S17118,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,694,865,98.48
+S17121,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,733,809,98.31
 S17125,Blok DM No. 58L,rocket stage,,Soviet Union,1986-11-18,1986,1986-090,35785,35846,10.05
-S17129,Ariane V16 major debris,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,781,827,98.31
+S17129,Ariane V16 major debris,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,781,827,98.31
 S17138,Kosmos-1794,dead satellite,,Soviet Union,1986-11-21,1986,1986-092,1466,1499,74.01
 S17139,Kosmos-1795,dead satellite,,Soviet Union,1986-11-21,1986,1986-092,1465,1482,74.01
 S17140,Kosmos-1796,dead satellite,,Soviet Union,1986-11-21,1986,1986-092,1454,1477,74.01
@@ -4338,7 +4338,7 @@ S17144,Kosmos-1800,dead satellite,,Soviet Union,1986-11-21,1986,1986-092,1398,14
 S17145,Kosmos-1801,dead satellite,,Soviet Union,1986-11-21,1986,1986-092,1385,1469,74.01
 S17146,Kosmos-3M 96-168 Stage 2,rocket stage,,Soviet Union,1986-11-21,1986,1986-092,1477,1675,74.02
 S17147,Blok-2BL,rocket stage,,Soviet Union,1986-11-20,1986,1986-091,5257,34510,71.66
-S17153,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,656,676,98.01
+S17153,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,656,676,98.01
 S17159,Kosmos-1802,dead satellite,,Soviet Union,1986-11-24,1986,1986-093,958,1019,82.93
 S17160,Kosmos-2M 22-459 Stage 2,rocket stage,,Soviet Union,1986-11-24,1986,1986-093,953,1010,82.93
 S17164,NNS O-30 despin weight?,part or cover,,United States,1985-08-03,1985,1985-066,981,1286,89.4
@@ -4348,16 +4348,16 @@ S17178,Tsiklon-3 86-104 Stage 3,rocket stage,,Soviet Union,1986-12-02,1986,1986-
 S17181,FLTSATCOM F7,dead satellite,,United States,1986-12-05,1986,1986-096,35979,36356,12.55
 S17191,Kosmos-1805,dead satellite,,Soviet Union,1986-12-10,1986,1986-097,386,388,82.45
 S17192,Tsiklon-3 86-103 Stage 3,rocket stage,,Soviet Union,1986-12-10,1986,1986-097,598,622,82.5
-S17203,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,773,959,98.6
+S17203,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,773,959,98.6
 S17213,Kosmos-1806,dead satellite,,Soviet Union,1986-12-12,1986,1986-098,7348,32973,68.64
 S17216,Blok-2BL,rocket stage,,Soviet Union,1986-12-12,1986,1986-098,5426,34337,70.23
-S17219,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,665,705,98.43
+S17219,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,665,705,98.43
 S17239,Kosmos-1808,dead satellite,,Soviet Union,1986-12-17,1986,1986-100,966,1016,82.93
 S17240,Kosmos-3M 72-353 Stage 2,rocket stage,,Soviet Union,1986-12-17,1986,1986-100,963,1005,82.93
 S17241,Kosmos-1809,dead satellite,,Soviet Union,1986-12-18,1986,1986-101,936,958,82.53
 S17242,Tsiklon-3 61-501 Stage 3,rocket stage,,Soviet Union,1986-12-18,1986,1986-101,940,963,82.53
 S17254,deb Ariane L6?,fragment,Ariane H8 L6,France,1983-06-16,1983,1986-026,462,27766,8.49
-S17255,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,502,25367,8.31
+S17255,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,502,25367,8.31
 S17268,deb S5M,fragment,Tsiklon-3 61-501 Stage 3,Soviet Union,1986-12-18,1986,1986-101,879,917,82.61
 S17269,deb S5M,fragment,Tsiklon-3 61-501 Stage 3,Soviet Union,1986-12-18,1986,1986-101,913,935,82.64
 S17270,deb S5M,fragment,Tsiklon-3 61-501 Stage 3,Soviet Union,1986-12-18,1986,1986-101,913,919,82.43
@@ -4370,15 +4370,15 @@ S17291,Tsiklon-3 86-105 Stage 3,rocket stage,,Soviet Union,1987-01-05,1987,1987-
 S17296,Tsiklon-3 86-101 Stage 3,rocket stage,,Soviet Union,1987-01-14,1987,1987-003,599,622,82.53
 S17303,Kosmos-1814,dead satellite,,Soviet Union,1987-01-21,1987,1987-006,753,789,74.06
 S17304,Kosmos-3M 72-361 Stage 2,rocket stage,,Soviet Union,1987-01-21,1987,1987-006,739,782,74.05
-S17325,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,420,23554,8.4
+S17325,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,420,23554,8.4
 S17328,Molniya-3,dead satellite,,Soviet Union,1987-01-22,1987,1987-008,861,39489,61.86
 S17333,Blok-ML 52-525,rocket stage,,Soviet Union,1987-01-22,1987,1987-008,457,40526,63.12
 S17359,Kosmos-1816,dead satellite,,Soviet Union,1987-01-29,1987,1987-009,958,1007,82.92
 S17360,Kosmos-3M 96-172 Stage 2,rocket stage,,Soviet Union,1987-01-29,1987,1987-009,950,997,82.92
-S17423,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,757,1009,98.7
+S17423,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,757,1009,98.7
 S17425,deb CZ-3 Y3,fragment,CZ-3 Y3 Stage 3,China,1986-02-01,1986,1986-010,468,23277,31.14
-S17429,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,577,625,99.06
-S17478,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,760,815,98.31
+S17429,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,577,625,99.06
+S17478,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,760,815,98.31
 S17506,USA 21,dead satellite,,United States,1987-02-12,1987,1987-015,835,39366,62.97
 S17507,Agena D 1524,rocket stage,,United States,1987-02-12,1987,1987-015,702,38893,63.05
 S17525,Kosmos-1821,dead satellite,,Soviet Union,1987-02-18,1987,1987-017,957,1013,82.91
@@ -4387,7 +4387,7 @@ S17527,Momo,dead satellite,,Japan,1987-02-19,1987,1987-018,876,888,98.82
 S17528,N-II-16F Stage 2,rocket stage,,Japan,1987-02-19,1987,1987-018,608,811,97.43
 S17535,Kosmos-1823,dead satellite,,Soviet Union,1987-02-20,1987,1987-020,1477,1523,73.6
 S17536,Tsiklon-3 76-106 Stage 3,rocket stage,,Soviet Union,1987-02-20,1987,1987-020,1478,1521,73.61
-S17543,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,762,929,98.54
+S17543,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,762,929,98.54
 S17561,GOES 7,dead satellite,,United States,1987-02-26,1987,1987-022,35872,35906,12.75
 S17563,Delta 179 Stage 3,rocket stage,,United States,1987-02-26,1987,1987-022,333,20303,17.87
 S17567,Tsiklon-3 76-108 Stage 3,rocket stage,,Soviet Union,1987-03-03,1987,1987-024,596,622,82.53
@@ -4427,7 +4427,7 @@ S17641,deb Kosmos-1275,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-05
 S17642,deb Kosmos-1275,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,724,763,82.86
 S17658,deb Agena D,fragment,Agena D 2706,United States,1969-09-30,1969,1969-082,860,939,70.36
 S17666,deb Snapshot,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1241,1301,90.25
-S17702,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,701,707,98.02
+S17702,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,701,707,98.02
 S17705,Blok DM No. 63L,rocket stage,,Soviet Union,1987-03-19,1987,1987-028,35793,36000,10.83
 S17706,Agila 1,dead satellite,,Philippines,1987-03-20,1987,1987-029,35876,35903,14.29
 S17713,deb Ablestar 008,fragment,Ablestar 008,United States,1961-06-29,1961,1961 OMI,853,942,66.21
@@ -4456,7 +4456,7 @@ S17804,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-05
 S17805,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-055,868,882,65.82
 S17806,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-055,925,996,65.84
 S17807,deb Kosmos-1375,fragment,Kosmos-1375,Soviet Union,1982-06-06,1982,1982-055,908,1000,65.83
-S17815,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,726,761,98.22
+S17815,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,726,761,98.22
 S17838,deb Kosmos-839,fragment,Kosmos-839,Soviet Union,1976-07-08,1976,1976-067,988,1967,65.98
 S17842,deb Kosmos-1741?  [UNID],part or cover,,Soviet Union,1986-04-17,1986,1986-030,712,735,74.02
 S17843,deb Kosmos-1741?  [UNID],part or cover,,Soviet Union,1986-04-17,1986,1986-030,712,733,74.03
@@ -4970,7 +4970,7 @@ S19851,Meteor-2,dead satellite,,Soviet Union,1989-02-28,1989,1989-018,934,950,82
 S19852,Tsiklon-3 65-607 Stage 3,rocket stage,,Soviet Union,1989-02-28,1989,1989-018,935,962,82.52
 S19853,deb Kosmos-1275,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,915,1092,82.99
 S19856,DM2-42L SOZ-2,part or cover,,Soviet Union,1989-01-10,1989,1989-001,547,18870,65.04
-S19857,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,629,35138,7.02
+S19857,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,629,35138,7.02
 S19874,JCSAT 1,dead satellite,,Japan,1989-03-06,1989,1989-020,35979,36009,14.8
 S19876,Meteosat 4,dead satellite,,Eumetsat (several countries),1989-03-06,1989,1989-020,36604,36790,14.79
 S19883,TDRS 4,dead satellite,,United States,1989-03-13,1989,1989-021,36208,36382,12.8
@@ -4996,7 +4996,7 @@ S19946,West Ford dipoles,part or cover,,United States,1963-05-09,1963,1963-014,3
 S19948,deb Agena D,fragment,Agena D 6231,United States,1970-04-08,1970,1970-025,1043,1680,99.57
 S19949,deb Kosmos-375,fragment,Kosmos-375,Soviet Union,1970-10-30,1970,1970-091,536,1217,62.61
 S19950,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1257,1305,90.25
-S19951,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,809,35275,7.36
+S19951,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,809,35275,7.36
 S19954,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1219,1263,90.39
 S19960,deb Kosmos-375,fragment,Kosmos-375,Soviet Union,1970-10-30,1970,1970-091,585,1812,62.93
 S19961,deb Ablestar,fragment,Ablestar 008,United States,1961-06-29,1961,1961 OMI,844,1092,65.64
@@ -5042,7 +5042,7 @@ S20104,Kosmos-3M 61-250 Stage 2,rocket stage,,Soviet Union,1989-07-04,1989,1989-
 S20107,Gorizont,dead satellite,,Soviet Union,1989-07-05,1989,1989-052,35872,36193,12.19
 S20110,Blok DM-2 No. 25L,rocket stage,,Soviet Union,1989-07-05,1989,1989-052,34879,35165,10.41
 S20122,Olympus,dead satellite,,European Space Agency,1989-07-12,1989,1989-053,35404,35559,12.04
-S20127,deb Ariane V24,fragment,Ariane H10 V24 main deb,France,1988-07-21,1988,1988-063,464,34543,7.37
+S20127,deb Ariane V24,fragment,Ariane H10 V24,France,1988-07-21,1988,1988-063,464,34543,7.37
 S20129,deb S5M 57-904,fragment,Tsiklon-3 57-904 Stage 3,Soviet Union,1989-09-28,1989,1989-080,547,1987,82.5
 S20131,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1234,1286,90.24
 S20149,Kosmos-2034,dead satellite,,Soviet Union,1989-07-25,1989,1989-059,962,1010,82.94
@@ -5130,7 +5130,7 @@ S20474,CZ-3 Y6 Stage 3,rocket stage,,China,1990-02-04,1990,1990-011,282,25273,30
 S20478,Momo-1B,dead satellite,,Japan,1990-02-07,1990,1990-013,903,911,99.2
 S20479,Orizuru,dead satellite,,Japan,1990-02-07,1990,1990-013,910,1740,99.07
 S20480,Fuji-OSCAR-20,dead satellite,,Japan,1990-02-07,1990,1990-013,910,1744,99.06
-S20488,deb Ariane V24,fragment,Ariane H10 V24 main deb,France,1988-07-21,1988,1988-063,1194,15065,7.25
+S20488,deb Ariane V24,fragment,Ariane H10 V24,France,1988-07-21,1988,1988-063,1194,15065,7.25
 S20491,H-I-21F Stage 2,rocket stage,,Japan,1990-02-07,1990,1990-013,890,1604,99.08
 S20499,Raduga,dead satellite,,Soviet Union,1990-02-15,1990,1990-016,35785,35831,12.12
 S20502,Blok DM-2 No. 41L,rocket stage,,Soviet Union,1990-02-15,1990,1990-016,35685,36034,12.27
@@ -5170,7 +5170,6 @@ S20575,deb PDD,part or cover,,United States,1990-04-11,1990,1990-031,540,576,90.
 S20576,deb PDD,part or cover,,United States,1990-04-11,1990,1990-031,438,472,89.42
 S20577,Kosmos-2074,dead satellite,,Soviet Union,1990-04-20,1990,1990-036,961,1002,82.94
 S20578,Kosmos-3M 26-195 Stage 2,rocket stage,,Soviet Union,1990-04-20,1990,1990-036,966,984,82.94
-S20580,Hubble Space Telescope,dead satellite,,United States,1990-04-24,1990,1990-037,466,469,28.47
 S20596,Kosmos-2076,dead satellite,,Soviet Union,1990-04-28,1990,1990-040,7798,32579,68.61
 S20599,Blok-2BL No. 86,rocket stage,,Soviet Union,1990-04-28,1990,1990-040,4927,34926,69.74
 S20607,MACSAT 1,dead satellite,,United States,1990-05-09,1990,1990-043,580,707,89.76
@@ -5229,7 +5228,6 @@ S20764,Delta 198 Stage 3,rocket stage,,United States,1990-08-18,1990,1990-074,44
 S20771,Yuri 3A,dead satellite,,Japan,1990-08-28,1990,1990-077,36128,36273,15.62
 S20774,Kosmos-2098,dead satellite,,Soviet Union,1990-08-28,1990,1990-078,383,1465,82.94
 S20775,Kosmos-3M 11-240 Stage 2,rocket stage,,Soviet Union,1990-08-28,1990,1990-078,343,806,82.9
-S20776,Skynet 4C,dead satellite,,United Kingdom,1990-08-30,1990,1990-079,36262,36275,13.28
 S20777,Eutelsat II F-1,dead satellite,,France,1990-08-30,1990,1990-079,36017,36078,14.91
 S20788,Feng Yun 1B,dead satellite,,China,1990-09-03,1990,1990-081,870,894,99
 S20791,CZ-4 Y2 Stage 3,rocket stage,,China,1990-09-03,1990,1990-081,880,955,99.06
@@ -5799,7 +5797,7 @@ S22089,Star 63F,part or cover,,United States,1992-08-13,1992,1992-054,346,36129,
 S22096,Satcom C4,dead satellite,,Gibraltar,1992-08-31,1992,1992-057,36112,36172,13.93
 S22097,Delta 213,rocket stage,,United States,1992-08-31,1992,1992-057,1768,2638,25.2
 S22098,Delta 213 Stage 3,rocket stage,,United States,1992-08-31,1992,1992-057,1732,35828,19.73
-S22101,deb Ariane V24,fragment,Ariane H10 V24 main deb,France,1988-07-21,1988,1988-063,420,9830,7.81
+S22101,deb Ariane V24,fragment,Ariane H10 V24,France,1988-07-21,1988,1988-063,420,9830,7.81
 S22108,GPS IIA-6,dead satellite,,United States,1992-09-09,1992,1992-058,21343,21448,54.68
 S22109,Delta 214,rocket stage,,United States,1992-09-09,1992,1992-058,605,649,19.78
 S22112,Kosmos-2209,dead satellite,,Russia,1992-09-10,1992,1992-059,35762,35871,13.45
@@ -6089,7 +6087,7 @@ S22840,deb S3M,fragment,Kosmos-3M 87-204 Stage 2,Russia,1991-02-12,1991,1991-009
 S22841,deb S3M,fragment,Kosmos-3M 87-204 Stage 2,Russia,1991-02-12,1991,1991-009,1475,1683,74.04
 S22842,deb S3M,fragment,Kosmos-3M 87-204 Stage 2,Russia,1991-02-12,1991,1991-009,1411,1630,73.88
 S22843,deb S3M,fragment,Kosmos-3M 87-204 Stage 2,Russia,1991-02-12,1991,1991-009,1323,1690,74.02
-S22850,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,850,35608,3.32
+S22850,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,850,35608,3.32
 S22871,INTELSAT 701,dead satellite,,United States,1993-10-22,1993,1993-066,36045,36065,11.22
 S22877,GPS IIA-14,dead satellite,,United States,1993-10-26,1993,1993-068,21279,21319,55.34
 S22880,Gorizont,dead satellite,,Russia,1993-10-28,1993,1993-069,35836,36086,14.04
@@ -6204,15 +6202,15 @@ S23227,Optus B3,dead satellite,,Australia,1994-08-27,1994,1994-055,36217,36250,1
 S23229,Star 63F S/N 005,part or cover,,United States,1994-08-27,1994,1994-055,412,37717,23.91
 S23230,Kiku-6,dead satellite,,Japan,1994-08-28,1994,1994-056,8337,38903,11.94
 S23233,DMSP F-12,dead satellite,,United States,1994-08-29,1994,1994-057,829,847,98.64
-S23237,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,852,35587,3.06
-S23238,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1001,35524,3.9
-S23239,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1077,35553,4.1
-S23240,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1092,35579,3.27
-S23241,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,837,35639,3.13
-S23242,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,916,35577,3.71
-S23243,deb Ariane V30,fragment,Ariane H10 V30 main deb,France,1989-04-02,1989,1989-027,579,36179,2.31
-S23244,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1391,35566,4.63
-S23245,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1072,35367,3.98
+S23237,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,852,35587,3.06
+S23238,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1001,35524,3.9
+S23239,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1077,35553,4.1
+S23240,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1092,35579,3.27
+S23241,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,837,35639,3.13
+S23242,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,916,35577,3.71
+S23243,deb Ariane V30,fragment,Ariane H10 V30,France,1989-04-02,1989,1989-027,579,36179,2.31
+S23244,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1391,35566,4.63
+S23245,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1072,35367,3.98
 S23247,Centaur TC-11,rocket stage,,United States,1994-08-27,1994,1994-054,35488,36469,12.22
 S23248,LAPS,rocket stage,,Japan,1994-08-28,1994,1994-056,8024,38460,12.27
 S23250,DMSP F-12 OLS Cover,part or cover,,United States,1994-08-29,1994,1994-057,536,538,98.06
@@ -6488,7 +6486,6 @@ S23827,IRS-P3,dead satellite,,India,1996-03-21,1996,1996-017,809,815,99.01
 S23828,PSLV-D3 PS4,rocket stage,,India,1996-03-21,1996,1996-017,791,840,99.03
 S23833,GPS IIA-16,dead satellite,,United States,1996-03-28,1996,1996-019,20693,20746,52.67
 S23836,deb Kosmos-985,fragment,Kosmos-985,Russia,1978-01-17,1978,1978-007,847,906,82.93
-S23839,INMARSAT III F-1,dead satellite,,United Kingdom,1996-04-03,1996,1996-020,35834,35905,11
 S23840,Centaur AC-122,rocket stage,,United States,1996-04-03,1996,1996-020,1038,35522,21.99
 S23841,deb FTV 1352,fragment,FTV 1352,United States,1966-08-19,1966,1966-077,1727,5201,89.12
 S23842,Astra 1F,dead satellite,,Luxembourg,1996-04-08,1996,1996-021,36085,36139,5.91
@@ -6555,7 +6552,6 @@ S24303,Zenit launch debris,part or cover,,Russia,1996-09-04,1996,1996-051,815,91
 S24304,Kosmos-2334,dead satellite,,Russia,1996-09-05,1996,1996-052,962,1008,82.94
 S24305,MEXICO-OSCAR-30,dead satellite,,Mexico,1996-09-05,1996,1996-052,961,1008,82.94
 S24306,Kosmos-3M 59-826 Stage 2,rocket stage,,Russia,1996-09-05,1996,1996-052,960,1000,82.94
-S24307,INMARSAT III F-2,dead satellite,,United Kingdom,1996-09-06,1996,1996-053,35839,35890,10.29
 S24313,Echostar II,dead satellite,,United States,1996-09-11,1996,1996-055,35760,35819,12.27
 S24315,AMC 1,dead satellite,,United States,1996-09-08,1996,1996-054,35953,36054,9.57
 S24320,GPS IIA-18,dead satellite,,United States,1996-09-12,1996,1996-056,21419,21583,53.63
@@ -6574,7 +6570,6 @@ S24652,Arabsat IIB,dead satellite,,Arabsat (several countries),1996-11-13,1996,1
 S24653,Africasat 2,dead satellite,,Malaysia,1996-11-13,1996,1996-063,35932,35985,12.54
 S24654,Ariane H10-3 V92,rocket stage,,France,1996-11-13,1996,1996-063,323,33406,4.09
 S24665,EUTELSAT 48A,dead satellite,,France,1996-11-21,1996,1996-067,36287,36361,12.3
-S24674,INMARSAT III F-3,dead satellite,,United Kingdom,1996-12-18,1996,1996-070,35829,35902,10.73
 S24675,Centaur AC-129,rocket stage,,United States,1996-12-18,1996,1996-070,1045,35747,22.34
 S24676,deb FTV 1352,fragment,FTV 1352,United States,1966-08-19,1966,1966-077,1545,5207,88.55
 S24677,Kosmos-2336,dead satellite,,Russia,1996-12-20,1996,1996-071,975,1011,82.94
@@ -6587,9 +6582,9 @@ S24712,deb Ariane V17,fragment,Ariane H10 V17,France,1986-03-28,1986,1986-026,45
 S24713,AMC 2,dead satellite,,United States,1997-01-30,1997,1997-002,35985,36039,11.21
 S24714,Nahuel 1A,dead satellite,,Argentina,1997-01-30,1997,1997-002,36001,36069,12.77
 S24720,Haruka,dead satellite,,Japan,1997-02-12,1997,1997-005,534,21105,31.14
-S24722,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,506,26530,7.17
-S24723,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,599,30747,6.93
-S24724,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,469,28699,5.51
+S24722,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,506,26530,7.17
+S24723,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,599,30747,6.93
+S24724,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,469,28699,5.51
 S24725,Kosmos-2337,dead satellite,,Russia,1997-02-14,1997,1997-006,1412,1427,82.61
 S24726,Kosmos-2338,dead satellite,,Russia,1997-02-14,1997,1997-006,1413,1421,82.6
 S24727,Kosmos-2339,dead satellite,,Russia,1997-02-14,1997,1997-006,1412,1413,82.6
@@ -6601,10 +6596,10 @@ S24732,Intelsat IS-26,dead satellite,,United States,1997-02-17,1997,1997-007,361
 S24737,DSP F18,dead satellite,,United States,1997-02-23,1997,1997-008,36080,36195,14.51
 S24739,IUS-4 SRM-1,rocket stage,,United States,1997-02-23,1997,1997-008,360,33760,27.68
 S24740,IUS-4 SRM-2,rocket stage,,United States,1997-02-23,1997,1997-008,35902,36106,14.7
-S24741,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,669,30634,6.69
+S24741,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,669,30634,6.69
 S24742,INTELSAT 801,dead satellite,,United States,1997-03-01,1997,1997-009,36183,36261,12.55
 S24748,DirecTV-6,dead satellite,,United States,1997-03-08,1997,1997-011,36017,36257,13.37
-S24751,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,489,22626,8.03
+S24751,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,489,22626,8.03
 S24752,deb Informator-1,fragment,Informator-1,Russia,1991-01-29,1991,1991-006,939,971,82.91
 S24753,DMSP F-14,dead satellite,,United States,1997-04-04,1997,1997-012,830,841,98.73
 S24761,Kosmos-2340,dead satellite,,Russia,1997-04-09,1997,1997-015,3638,36704,65.34
@@ -6711,7 +6706,7 @@ S25078,Iridium 44,dead satellite,,United States,1997-12-08,1997,1997-077,754,758
 S25085,deb S3M,fragment,Kosmos-3M 87-204 Stage 2,Russia,1991-02-12,1991,1991-009,1426,1719,74.11
 S25086,Galaxy 8i,dead satellite,,United States,1997-12-08,1997,1997-078,35928,35964,14.17
 S25097,deb FTV 1352,fragment,FTV 1352,United States,1966-08-19,1966,1966-077,1477,5386,88.23
-S25098,deb Ariane L01,fragment,Ariane H8 LO1 main deb,France,1979-12-24,1979,1979-104,516,16439,17.54
+S25098,deb Ariane L01,fragment,Ariane H8 LO1,France,1979-12-24,1979,1979-104,516,16439,17.54
 S25104,Iridium 45,dead satellite,,United States,1997-12-20,1997,1997-082,366,448,86.35
 S25105,Iridium 24,dead satellite,,United States,1997-08-21,1997,1997-043,740,758,86.39
 S25110,INTELSAT 804,dead satellite,,United States,1997-12-22,1997,1997-083,35752,35819,13.34
@@ -6723,7 +6718,6 @@ S25136,Delta 252 Stage 3,rocket stage,,United States,1998-01-10,1998,1998-002,11
 S25138,deb Delta,part or cover,,United States,1998-01-10,1998,1998-002,752,1228,26.88
 S25149,Centaur AC-109,rocket stage,,United States,1998-01-29,1998,1998-005,2125,37150,62.14
 S25152,Star One B3,dead satellite,,Brazil,1998-02-04,1998,1998-006,36070,36098,11.21
-S25153,INMARSAT III F-5,dead satellite,,United Kingdom,1998-02-04,1998,1998-006,35763,35808,10.12
 S25156,deb Transit VBN-2,fragment,Transit VBN-2,United States,1963-12-05,1963,1963-049,1012,1076,89.92
 S25158,Orbcomm G1,dead satellite,,United States,1998-02-10,1998,1998-007,740,804,107.96
 S25160,Taurus 2 Stage 4,rocket stage,,United States,1998-02-10,1998,1998-007,772,860,108.02
@@ -6754,8 +6748,8 @@ S25260,SPOT-4,dead satellite,,France,1998-03-24,1998,1998-017,696,714,98.25
 S25261,Ariane H10-3 V107,rocket stage,,France,1998-03-24,1998,1998-017,768,771,98.8
 S25270,Star 37D motor slag?,fragment,Delta 57 Stage 3,United States,1968-07-04,1968,1968-055,661,4722,120.57
 S25273,Iridium 57,dead satellite,,United States,1998-03-30,1998,1998-019,769,772,86.4
-S25279,Ariane H10 V33 main deb,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,337,32006,7.47
-S25282,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,374,29006,7.82
+S25279,Ariane H10 V33 main deb,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,337,32006,7.47
+S25282,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,374,29006,7.82
 S25284,Start DS cover?,part or cover,,Russia,1993-03-25,1993,1993-014,666,922,75.76
 S25286,Iridium 63,dead satellite,,United States,1998-04-07,1998,1998-021,767,769,86.4
 S25306,Globalstar M014,dead satellite,,United States,1998-04-24,1998,1998-023,1838,1839,51.98
@@ -6841,13 +6835,12 @@ S25516,AMC 5,dead satellite,,United States,1998-10-28,1998,1998-063,36039,36061,
 S25522,Intelsat IS-8,dead satellite,,United States,1998-11-04,1998,1998-065,36023,38528,9.64
 S25525,Blok DM3 No. 10L,rocket stage,,Russia,1998-11-04,1998,1998-065,6776,35897,17.41
 S25526,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,932,984,100.57
-S25538,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,576,35992,7.15
-S25539,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,378,29432,6.79
-S25540,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,376,25999,6.65
-S25541,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,488,33693,6.98
-S25542,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,435,34751,6.74
-S25543,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,476,35146,6.54
-S25544,Zarya,dead satellite,,United States,1998-11-20,1998,1998-067,412,421,51.63
+S25538,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,576,35992,7.15
+S25539,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,378,29432,6.79
+S25540,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,376,25999,6.65
+S25541,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,488,33693,6.98
+S25542,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,435,34751,6.74
+S25543,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,476,35146,6.54
 S25546,BONUM-1,dead satellite,,Russia,1998-11-22,1998,1998-068,36125,36147,11.29
 S25548,Delta 263 Stage 3,rocket stage,,United States,1998-11-22,1998,1998-068,1283,36650,19.41
 S25558,EUTELSAT 115 WEST A,dead satellite,,Mexico,1998-12-06,1998,1998-070,36220,36234,10.76
@@ -6925,10 +6918,10 @@ S25756,Uribyol-3,dead satellite,,South Korea,1999-05-26,1999,1999-029,696,716,98
 S25757,DLR-TUBSAT,dead satellite,,Germany,1999-05-26,1999,1999-029,706,728,98.68
 S25758,Oceansat,dead satellite,,India,1999-05-26,1999,1999-029,707,709,98
 S25759,PSLV-D3 PS4,rocket stage,,India,1999-05-26,1999,1999-029,687,725,98.59
-S25765,deb Ariane L01,fragment,Ariane H8 LO1 main deb,France,1979-12-24,1979,1979-104,480,17425,19.93
-S25766,deb Ariane L01,fragment,Ariane H8 LO1 main deb,France,1979-12-24,1979,1979-104,537,19598,20.59
-S25767,deb Ariane L01,fragment,Ariane H8 LO1 main deb,France,1979-12-24,1979,1979-104,310,4238,17.81
-S25768,deb Ariane L01,fragment,Ariane H8 LO1 main deb,France,1979-12-24,1979,1979-104,741,16121,17.73
+S25765,deb Ariane L01,fragment,Ariane H8 LO1,France,1979-12-24,1979,1979-104,480,17425,19.93
+S25766,deb Ariane L01,fragment,Ariane H8 LO1,France,1979-12-24,1979,1979-104,537,19598,20.59
+S25767,deb Ariane L01,fragment,Ariane H8 LO1,France,1979-12-24,1979,1979-104,310,4238,17.81
+S25768,deb Ariane L01,fragment,Ariane H8 LO1,France,1979-12-24,1979,1979-104,741,16121,17.73
 S25770,Globalstar M025,dead satellite,,United States,1999-06-10,1999,1999-031,2045,2049,51.98
 S25771,Globalstar M049,dead satellite,,United States,1999-06-10,1999,1999-031,2098,2101,51.99
 S25772,Globalstar M047,dead satellite,,United States,1999-06-10,1999,1999-031,1987,2014,51.99
@@ -6951,17 +6944,17 @@ S25808,deb DM2-26L SOZ-1,fragment,DM2-26L SOZ-1,Russia,1987-09-16,1987,1987-079,
 S25809,deb DM2-26L SOZ-1,fragment,DM2-26L SOZ-1,Russia,1987-09-16,1987,1987-079,388,9378,65.05
 S25810,deb DM2-26L SOZ-1,fragment,DM2-26L SOZ-1,Russia,1987-09-16,1987,1987-079,364,9937,64.26
 S25818,deb DM2-34L SOZ-1,fragment,DM2-34L SOZ-1,Russia,1989-12-27,1989,1989-101,613,5332,46.2
-S25822,deb Ariane L8,fragment,Ariane H8 L8 main deb,France,1984-03-05,1984,1984-023,1030,31597,7.69
-S25823,deb Ariane L8,fragment,Ariane H8 L8 main deb,France,1984-03-05,1984,1984-023,758,30912,8.2
-S25824,deb Ariane L8,fragment,Ariane H8 L8 main deb,France,1984-03-05,1984,1984-023,848,31459,8.3
+S25822,deb Ariane L8,fragment,Ariane H8 L8,France,1984-03-05,1984,1984-023,1030,31597,7.69
+S25823,deb Ariane L8,fragment,Ariane H8 L8,France,1984-03-05,1984,1984-023,758,30912,8.2
+S25824,deb Ariane L8,fragment,Ariane H8 L8,France,1984-03-05,1984,1984-023,848,31459,8.3
 S25825,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,965,1026,100.33
 S25832,deb S5M,fragment,Tsiklon-3 55-502 Stage 3,Russia,1978-10-26,1978,1978-100,1682,1700,82.55
-S25837,deb Ariane L01,fragment,Ariane H8 LO1 main deb,France,1979-12-24,1979,1979-104,263,1749,17.92
+S25837,deb Ariane L01,fragment,Ariane H8 LO1,France,1979-12-24,1979,1979-104,263,1749,17.92
 S25838,deb Kosmos-1285,fragment,Kosmos-1285,Russia,1981-08-04,1981,1981-071,3662,37119,67.96
 S25839,deb Kosmos-1285,fragment,Kosmos-1285,Russia,1981-08-04,1981,1981-071,3252,37509,67.6
 S25840,deb Kosmos-1285,fragment,Kosmos-1285,Russia,1981-08-04,1981,1981-071,4474,36341,69.09
 S25842,SGS yo weight?,part or cover,,United States,1983-07-14,1983,1983-072,1912,19317,65.27
-S25844,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,379,25959,7.45
+S25844,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,379,25959,7.45
 S25847,Molniya-3,dead satellite,,Russia,1999-07-08,1999,1999-036,2164,38193,63.54
 S25850,Blok-ML 47-547,rocket stage,,Russia,1999-07-08,1999,1999-036,2342,38714,63.77
 S25851,Globalstar M035,dead satellite,,United States,1999-07-10,1999,1999-037,2127,2150,51.99
@@ -7001,9 +6994,8 @@ S25910,Globalstar M055,dead satellite,,United States,1999-09-22,1999,1999-049,15
 S25913,Echostar V,dead satellite,,United States,1999-09-23,1999,1999-050,36196,36243,12.3
 S25919,Ikonos,dead satellite,,United States,1999-09-24,1999,1999-051,569,577,98.11
 S25922,Galaxy 27,dead satellite,,United States,1999-09-25,1999,1999-052,36068,36212,10.68
-S25924,ABS 6,dead satellite,,Hong Kong,1999-09-26,1999,1999-053,35777,35797,0.02
 S25927,Blok DM3 No. 18L,rocket stage,,Russia,1999-09-26,1999,1999-053,6465,35975,17.35
-S25928,deb Ariane V42,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,586,27991,7.62
+S25928,deb Ariane V42,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,586,27991,7.62
 S25931,deb FTV 1352,fragment,FTV 1352,United States,1966-08-19,1966,1966-077,1276,5754,87.59
 S25936,deb CZ-3 Y3,fragment,CZ-3 Y3 Stage 3,China,1986-02-01,1986,1986-010,390,25810,30.53
 S25937,DirecTV 1R,dead satellite,,United States,1999-10-10,1999,1999-056,36125,36190,11.07
@@ -7027,7 +7019,6 @@ S25978,Clementine,dead satellite,,France,1999-12-03,1999,1999-064,416,419,98.15
 S25979,Ariane H10-3 V124,rocket stage,,France,1999-12-03,1999,1999-064,438,443,98.17
 S25980,Orbcomm D2,dead satellite,,United States,1999-12-04,1999,1999-065,757,770,45.03
 S25983,Orbcomm D5,dead satellite,,United States,1999-12-04,1999,1999-065,747,761,45.03
-S25984,Orbcomm D8 main debris,dead satellite,,United States,1999-12-04,1999,1999-065,757,763,45.04
 S25986,Orbcomm D6,dead satellite,,United States,1999-12-04,1999,1999-065,760,768,45.04
 S25990,Ariane 5 L504 EPS,rocket stage,,European Space Agency,1999-12-10,1999,1999-066,20510,92127,71.62
 S25991,DMSP F-15,dead satellite,,United States,1999-12-12,1999,1999-067,826,840,98.97
@@ -7115,7 +7106,6 @@ S26096,Ariane H10-3 V127,rocket stage,,France,2000-02-18,2000,2000-012,295,30847
 S26098,Ekspress 6A,dead satellite,,Russia,2000-03-12,2000,2000-013,36341,36379,13.36
 S26101,Blok DM-2M No. 10L,rocket stage,,Russia,2000-03-12,2000,2000-013,35628,35675,14.37
 S26103,Taurus 5 Stage 4,rocket stage,,United States,2000-03-12,2000,2000-014,420,439,97.44
-S26107,Spectrum 1,dead satellite,,Cayman Is.,2000-03-21,2000,2000-016,35767,35807,9.58
 S26108,Insat 3B,dead satellite,,India,2000-03-21,2000,2000-016,35912,36002,11.25
 S26109,Sylda 5 SY-02,part or cover,,France,2000-03-21,2000,2000-016,607,35350,6.47
 S26110,Ariane 5 L505 EPS,rocket stage,,France,2000-03-21,2000,2000-016,717,35409,7.24
@@ -7272,16 +7262,15 @@ S26527,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-1
 S26528,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,936,30089,27.57
 S26529,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,638,30664,26.4
 S26530,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,486,28959,27.29
-S26532,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,887,21199,15.89
-S26534,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,442,32426,15.64
-S26535,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,381,19370,19.76
+S26532,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,887,21199,15.89
+S26534,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,442,32426,15.64
+S26535,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,381,19370,19.76
 S26536,NOAA 16,dead satellite,,United States,2000-09-21,2000,2000-055,837,854,98.46
 S26545,Malaysia-OSCAR-46,dead satellite,,Malaysia,2000-09-26,2000,2000-057,550,622,64.55
 S26547,Unisat,dead satellite,,Italy,2000-09-26,2000,2000-057,497,566,64.54
 S26548,Saudi-OSCAR-41,dead satellite,,Saudi Arabia,2000-09-26,2000,2000-057,527,591,64.54
 S26549,Saudi-OSCAR-42,dead satellite,,Saudi Arabia,2000-09-26,2000,2000-057,555,631,64.55
 S26550,Dnepr 02 Stage 3,rocket stage,,Russia,2000-09-26,2000,2000-057,565,1346,64.56
-S26554,NSS 11,dead satellite,,Gibraltar,2000-10-01,2000,2000-059,35773,35800,2.62
 S26557,Blok DM3 No. 13L,rocket stage,,Russia,2000-10-01,2000,2000-059,7317,35658,15.49
 S26559,N-SAT-110,dead satellite,,Japan,2000-10-06,2000,2000-060,36081,36109,7.28
 S26562,Pegasus F30 Stage 3,rocket stage,,United States,2000-10-09,2000,2000-061,482,497,1.96
@@ -7291,7 +7280,6 @@ S26566,Kosmos-2376,dead satellite,,Russia,2000-10-13,2000,2000-063,18926,19334,6
 S26569,Blok DM-2 No. 91L,rocket stage,,Russia,2000-10-13,2000,2000-063,19072,19134,65.05
 S26577,IABS-8,rocket stage,,United States,2000-10-20,2000,2000-065,35277,35788,14.01
 S26578,Thuraya 1,dead satellite,,United Arab Emirates,2000-10-21,2000,2000-066,36114,36187,10.08
-S26580,AMC 6,dead satellite,,United States,2000-10-21,2000,2000-067,35767,35806,0.64
 S26583,Blok DM3 No. 19L,rocket stage,,Russia,2000-10-21,2000,2000-067,5737,35845,17.18
 S26590,Intelsat IS-12,dead satellite,,United States,2000-10-29,2000,2000-068,36078,36199,8.81
 S26591,Ariane H10-3 V134,rocket stage,,France,2000-10-29,2000,2000-068,323,24667,6.95
@@ -7325,10 +7313,10 @@ S26671,deb FTV 1352,fragment,FTV 1352,United States,1966-08-19,1966,1966-077,261
 S26672,Star 37D motor slag?,fragment,Delta 57 Stage 3,United States,1968-07-04,1968,1968-055,616,3285,120.47
 S26677,deb Kosmos-1188,fragment,Kosmos-1188,Russia,1980-06-14,1980,1980-050,4515,37197,72.53
 S26680,deb Kosmos-1285,fragment,Kosmos-1285,Russia,1981-08-04,1981,1981-071,422,40306,62.42
-S26681,deb Ariane L8,fragment,Ariane H8 L8 main deb,France,1984-03-05,1984,1984-023,637,31257,9.09
-S26683,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,794,35977,6.3
-S26684,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,602,34143,6.3
-S26685,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,1128,36637,6.89
+S26681,deb Ariane L8,fragment,Ariane H8 L8,France,1984-03-05,1984,1984-023,637,31257,9.09
+S26683,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,794,35977,6.3
+S26684,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,602,34143,6.3
+S26685,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,1128,36637,6.89
 S26690,GPS IIR-7,dead satellite,,United States,2001-01-30,2001,2001-004,20999,21011,55.35
 S26694,SICRAL 1,dead satellite,,Italy,2001-02-07,2001,2001-005,36185,36257,11.53
 S26695,Skynet 4F,dead satellite,,United Kingdom,2001-02-07,2001,2001-005,36070,36140,12.33
@@ -7336,17 +7324,17 @@ S26696,Ariane H10-3 V139,rocket stage,,France,2001-02-07,2001,2001-005,320,29870
 S26701,deb Delta 111,fragment,Delta 111,United States,1975-06-12,1975,1975-052,860,1243,99.74
 S26703,Start-1 (N4) Stage 4,rocket stage,,Russia,2001-02-20,2001,2001-007,534,548,97.67
 S26716,Centaur TC-22,rocket stage,,United States,2001-02-27,2001,2001-009,35680,35790,12.77
-S26717,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,607,35640,8.22
+S26717,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,607,35640,8.22
 S26719,EUTELSAT 133 WEST A,dead satellite,,France,2001-03-08,2001,2001-011,36176,36236,7.86
 S26720,BSAT-2a,dead satellite,,Japan,2001-03-08,2001,2001-011,36061,36131,11.14
 S26721,Ariane 5 L509 EPS,rocket stage,,France,2001-03-08,2001,2001-011,918,35590,1.32
 S26722,Sylda 5 SY-07C,part or cover,,France,2001-03-08,2001,2001-011,915,35831,1.76
 S26724,XM-2,dead satellite,,United States,2001-03-18,2001,2001-012,36092,36152,10.03
 S26725,Blok DM-SL No. 5L,rocket stage,,United States,2001-03-18,2001,2001-012,919,35733,1.33
-S26726,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,556,35498,8.43
-S26727,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,569,35294,8.6
-S26728,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,456,32669,7.82
-S26729,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,453,35091,8.02
+S26726,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,556,35498,8.43
+S26727,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,569,35294,8.6
+S26728,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,456,32669,7.82
+S26729,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,453,35091,8.02
 S26731,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1261,1299,90.26
 S26732,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1230,1324,90.26
 S26733,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1256,1310,90.24
@@ -7373,18 +7361,18 @@ S26782,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-1
 S26783,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,1072,29929,27.06
 S26785,deb CZ-3 Y2,fragment,CZ-3 Y2 Stage 3,China,1984-04-08,1984,1984-035,416,27695,30.29
 S26786,deb Kosmos-1247,fragment,Kosmos-1247,Russia,1981-02-19,1981,1981-016,4899,34671,70.34
-S26787,deb Ariane V14,fragment,Ariane H8 V14 main deb,France,1985-07-02,1985,1985-056,999,35263,7.46
+S26787,deb Ariane V14,fragment,Ariane H8 V14,France,1985-07-02,1985,1985-056,999,35263,7.46
 S26788,deb CZ-3 Y3,fragment,CZ-3 Y3 Stage 3,China,1986-02-01,1986,1986-010,629,30502,30.68
-S26790,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1107,35620,3.8
+S26790,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1107,35620,3.8
 S26792,Star 48 yo weight,part or cover,,United States,1992-02-23,1992,1992-009,241,10626,34.47
-S26794,deb Ariane V42,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,660,28173,7.92
+S26794,deb Ariane V42,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,660,28173,7.92
 S26795,deb DM2-45L SOZ-1,fragment,DM2-33L SOZ-1,Russia,1990-11-23,1990,1990-102,989,4021,45.82
-S26806,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,1065,36513,5.81
-S26807,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,1028,36565,6.06
-S26808,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,686,37365,6.23
-S26809,deb Ariane V24,fragment,Ariane H10 V24 main deb,France,1988-07-21,1988,1988-063,374,30010,6.53
-S26810,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,846,36936,6.19
-S26812,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,1008,35922,6.35
+S26806,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,1065,36513,5.81
+S26807,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,1028,36565,6.06
+S26808,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,686,37365,6.23
+S26809,deb Ariane V24,fragment,Ariane H10 V24,France,1988-07-21,1988,1988-063,374,30010,6.53
+S26810,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,846,36936,6.19
+S26812,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,1008,35922,6.35
 S26816,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,994,1083,100.33
 S26817,NNS O-10 insulation?,fragment,NNS 30100,United States,1966-08-18,1966,1966-076,977,1035,88.83
 S26818,Kosmos-2378,dead satellite,,Russia,2001-06-08,2001,2001-023,961,1008,82.93
@@ -7440,8 +7428,8 @@ S26906,Centaur AC-160,rocket stage,,United States,2001-09-08,2001,2001-040,608,1
 S26907,USA 160 P/L 2,dead satellite,,United States,2001-09-08,2001,2001-040,596,1604,63.36
 S26911,US-A coolant,fragment,Kosmos-1249,Russia,1981-03-05,1981,1981-021,883,960,64.96
 S26921,SGS-II yo weight?,part or cover,,United States,1985-10-09,1985,1985-093,400,20920,62.82
-S26922,deb Ariane L8,fragment,Ariane H8 L8 main deb,France,1984-03-05,1984,1984-023,1202,28865,8.73
-S26924,deb Ariane L8,fragment,Ariane H8 L8 main deb,France,1984-03-05,1984,1984-023,1085,31785,7.96
+S26922,deb Ariane L8,fragment,Ariane H8 L8,France,1984-03-05,1984,1984-023,1202,28865,8.73
+S26924,deb Ariane L8,fragment,Ariane H8 L8,France,1984-03-05,1984,1984-023,1085,31785,7.96
 S26927,EUTELSAT 12 WEST B,dead satellite,,France,2001-09-25,2001,2001-042,36238,36327,7.11
 S26930,Picosat,dead satellite,,United States,2001-09-30,2001,2001-043,784,788,67
 S26932,Navy-OSCAR-45,dead satellite,,United States,2001-09-30,2001,2001-043,782,791,67.06
@@ -7709,7 +7697,7 @@ S270256,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,12
 S270257,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,714,980,86.1
 S270258,deb S5M,fragment,Tsiklon-3 55-502 Stage 3,Soviet Union,1978-10-26,1978,1978-100,1503,1642,82.44
 S270259,deb S5M,fragment,Tsiklon-3 55-502 Stage 3,Soviet Union,1978-10-26,1978,1978-100,1201,1663,82.44
-S27026,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,569,34268,7.49
+S27026,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,569,34268,7.49
 S270260,deb Kosmos-1275?,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,932,2376,83.36
 S270261,deb IS [886 or other],fragment,Kosmos-886,Soviet Union,1976-12-27,1976,1976-126,1113,1548,63.22
 S270262,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1255,1308,90.27
@@ -7720,7 +7708,7 @@ S270266,deb S5M,fragment,Tsiklon-3 55-502 Stage 3,Soviet Union,1978-10-26,1978,1
 S270267,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1257,1302,90.27
 S270268,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1250,1294,90.27
 S270269,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-056,1086,1210,82.59
-S27027,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,783,36188,8.17
+S27027,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,783,36188,8.17
 S270270,deb S5M,fragment,Tsiklon-3 55-502 Stage 3,Soviet Union,1978-10-26,1978,1978-100,1250,1615,82.45
 S270271,deb Delta 98/104/126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1315,1548,102.19
 S270272,deb Kosmos-1275?,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,898,2631,83.1
@@ -7739,7 +7727,7 @@ S270285,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,68
 S270286,deb Delta 98/104/126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1122,1415,101.82
 S270287,deb S5M,fragment,Tsiklon-3 57-902 Stage 3,Russia,1991-09-28,1991,1991-068,1500,1700,82.45
 S270288,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1256,1306,90.28
-S27029,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,605,35321,8.98
+S27029,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,605,35321,8.98
 S270292,deb Kosmos-1823?,fragment,Kosmos-1823,Russia,1987-02-20,1987,1987-020,1450,1480,73.6
 S270293,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,715,725,98.63
 S270294,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,744,857,99.17
@@ -7748,7 +7736,7 @@ S270296,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,12
 S270297,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1232,1299,90.26
 S270298,Unk Molniya orbit debris,fragment,,Unknown,,,,420,39222,60.87
 S270299,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1261,1298,90.25
-S27030,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,475,34226,8.59
+S27030,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,475,34226,8.59
 S270300,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,718,767,98.87
 S270302,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,750,771,98.93
 S270303,Unk SSO debris,fragment,,Unknown,,,,650,704,98.63
@@ -7758,7 +7746,7 @@ S270306,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,12
 S270307,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-056,969,1130,82.68
 S270308,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-056,1122,1440,82.58
 S270309,Unk SSO debris,fragment,,Unknown,,,,585,641,98.34
-S27031,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,347,24614,7.97
+S27031,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,347,24614,7.97
 S270310,deb Kosmos-1275?,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,933,1229,82.94
 S270311,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,741,781,98.78
 S270312,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,814,855,98.46
@@ -7769,7 +7757,7 @@ S270316,deb Meteor-2?,fragment,Meteor-2,Russia,1979-10-31,1979,1979-095,833,845,
 S270317,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1270,1309,90.25
 S270318,deb Kosmos-1275?,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,868,1008,82.98
 S270319,deb Delta 98/104/126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1119,1827,103.28
-S27032,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,521,35242,7.91
+S27032,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,521,35242,7.91
 S270320,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1243,1288,90.24
 S270321,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1267,1316,90.25
 S270322,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1265,1315,90.25
@@ -7780,7 +7768,7 @@ S270326,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,12
 S270327,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1259,1299,90.28
 S270328,Unk NOSS debris,fragment,USA 74,United States,1991-11-08,1991,1991-076,1169,1397,63.46
 S270329,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,770,773,86.4
-S27033,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,466,34556,8.45
+S27033,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,466,34556,8.45
 S270330,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,1077,1143,100.29
 S270331,deb Delta 111,fragment,Delta 111,United States,1975-06-12,1975,1975-052,1400,1753,100.92
 S270332,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,688,895,86.45
@@ -7791,7 +7779,7 @@ S270336,deb Meteor-2?,fragment,Meteor-2,Russia,1979-10-31,1979,1979-095,807,840,
 S270337,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1224,1266,90.2
 S270338,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,845,1061,99.05
 S270339,deb Kosmos-1275?,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,941,2287,83.24
-S27034,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,778,35685,7.73
+S27034,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,778,35685,7.73
 S270340,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,848,1060,98.85
 S270341,deb Kosmos-1275?,fragment,Kosmos-1275,Soviet Union,1981-06-04,1981,1981-053,941,2412,83.25
 S270342,Probable deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,764,929,98.69
@@ -7803,30 +7791,30 @@ S270347,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-05
 S270348,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-056,1063,1420,82.63
 S270349,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-056,1165,1199,82.55
 S270351,deb Centaur AV-073,fragment,Centaur AV-073,United States,2018-10-17,2018,2018-079,483,26755,12.22
-S270352,deb Ariane (V28?),fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,664,35674,8.88
-S27036,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,622,35715,9.19
+S270352,deb Ariane (V28?),fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,664,35674,8.88
+S27036,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,622,35715,9.19
 S270365,Unk Molniya debris,fragment,,Unknown,,,,1037,39385,62.31
 S270376,deb Delta 98/104/126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1178,1328,102.98
 S270378,deb S5M,fragment,Tsiklon-3 82-803 Stage 3,Russia,1991-08-15,1991,1991-056,869,1505,82.54
-S27038,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,378,35198,8.73
+S27038,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,378,35198,8.73
 S270387,deb Meteor-2?,fragment,Meteor-2,Russia,1979-10-31,1979,1979-095,841,855,81.21
-S27039,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,608,35657,8.19
-S27040,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,885,35739,7.32
+S27039,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,608,35657,8.19
+S27040,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,885,35739,7.32
 S270408,Unk LEO debris,fragment,,Unknown,,,,971,977,89.2
 S270413,Unk LEO debris,fragment,,Unknown,,,,564,779,88.76
-S27042,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,705,35691,7.66
+S27042,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,705,35691,7.66
 S270425,Unk LEO debris,fragment,,Unknown,,,,593,803,88.49
 S270429,Unk LEO debris,fragment,,Unknown,,,,782,801,87.86
-S27043,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,742,35690,7.75
+S27043,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,742,35690,7.75
 S270438,Unk LEO debris,fragment,,Unknown,,,,639,1014,88.94
-S27044,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,452,34512,7.61
+S27044,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,452,34512,7.61
 S270447,NROCpolar debris,fragment,,United States,,,,636,781,89.08
 S270448,NROCpolar debris,fragment,,United States,,,,790,896,89.15
 S270449,NROCpolar debris,fragment,,United States,,,,794,859,88.98
-S27046,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,782,35765,7.9
-S27047,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,453,29394,8.89
-S27048,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,248,15184,8.22
-S27049,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,368,27425,8.35
+S27046,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,782,35765,7.9
+S27047,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,453,29394,8.89
+S27048,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,248,15184,8.22
+S27049,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,368,27425,8.35
 S27051,G-11A Canister,part or cover,,United States,1990-07-25,1990,1990-065,293,29128,18.23
 S27052,G-11B Canister,part or cover,,United States,1990-07-25,1990,1990-065,328,30405,17.99
 S27055,Kosmos-2384,dead satellite,,Russia,2001-12-28,2001,2001-058,1415,1431,82.55
@@ -7872,7 +7860,6 @@ S27419,deb USA 77,part or cover,,United States,1991-11-08,1991,1991-076,900,1284
 S27420,USA 60 cover?,part or cover,,United States,1990-06-08,1990,1990-050,1051,1164,63.4
 S27421,SPOT 5,dead satellite,,France,2002-05-04,2002,2002-021,617,802,97.96
 S27422,Ariane H10-3 V151,rocket stage,,France,2002-05-04,2002,2002-021,778,796,98.61
-S27426,T5,dead satellite,,United States,2002-05-07,2002,2002-023,35772,35801,5.36
 S27429,Blok DM3 No. 21L,rocket stage,,Russia,2002-05-07,2002,2002-023,6246,35956,16.79
 S27430,Hai Yang 1-01,dead satellite,,China,2002-05-15,2002,2002-024,775,786,98.76
 S27432,CZ-4B Y5 Stage 3,rocket stage,,China,2002-05-15,2002,2002-024,808,879,98.84
@@ -7881,7 +7868,6 @@ S27436,Kosmos-2389,dead satellite,,Russia,2002-05-28,2002,2002-026,945,1016,82.9
 S27437,Kosmos-3M 21-702 Stage 2,rocket stage,,Russia,2002-05-28,2002,2002-026,942,1006,82.95
 S27441,Ekspress A1R,dead satellite,,Russia,2002-06-10,2002,2002-029,36085,36092,12.01
 S27444,Blok DM-2M No. 11L,rocket stage,,Russia,2002-06-10,2002,2002-029,36023,36115,14.31
-S27445,Galaxy 3C,dead satellite,,United States,2002-06-15,2002,2002-030,35783,35790,4.23
 S27446,Blok DM-SL No. 8L,rocket stage,,United States,2002-06-15,2002,2002-030,426,40705,1.08
 S27453,NOAA 17,dead satellite,,United States,2002-06-24,2002,2002-032,795,812,98.89
 S27460,EUTELSAT 5 WEST A,dead satellite,,France,2002-07-05,2002,2002-035,36305,36361,6.57
@@ -7919,7 +7905,6 @@ S27528,Hispasat 143W-1,dead satellite,,Spain,2002-09-18,2002,2002-044,35951,3638
 S27534,Nadezhda-M,dead satellite,,Russia,2002-09-26,2002,2002-046,961,1015,82.93
 S27535,Kosmos-3M 21-706 Stage 2,rocket stage,,Russia,2002-09-26,2002,2002-046,954,1010,82.93
 S27536,deb CZ-4B Y1,fragment,CZ-4B Y1 Stage 3,China,1999-10-14,1999,1999-057,644,680,98.44
-S27540,Integral,dead satellite,,European Space Agency,2002-10-17,2002,2002-048,3389,146078,87.87
 S27545,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1262,1297,90.25
 S27554,EUTELSAT 33B,dead satellite,,France,2002-11-20,2002,2002-051,35727,35813,9.43
 S27555,Delta 293,rocket stage,,United States,2002-11-20,2002,2002-051,506,34398,13.87
@@ -7939,15 +7924,15 @@ S27578,deb Delta 111,fragment,Delta 111,United States,1975-06-12,1975,1975-052,9
 S27580,deb PSLV-C3 PS4,fragment,PSLV-C3-PS4,India,2001-10-22,2001,2001-049,603,665,98.23
 S27582,deb PSLV-C3 PS4,fragment,PSLV-C3-PS4,India,2001-10-22,2001,2001-049,508,542,98.29
 S27585,deb PSLV-C3 PS4,fragment,PSLV-C3-PS4,India,2001-10-22,2001,2001-049,570,641,98.27
-S27593,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,516,35257,7.46
-S27594,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,463,34272,7.34
-S27595,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,513,35296,7.46
+S27593,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,516,35257,7.46
+S27594,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,463,34272,7.34
+S27595,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,513,35296,7.46
 S27597,Midori-2,dead satellite,,Japan,2002-12-14,2002,2002-056,793,794,98.82
 S27598,Fedsat,dead satellite,,Australia,2002-12-14,2002,2002-056,785,799,98.89
 S27599,WEOS,dead satellite,,Japan,2002-12-14,2002,2002-056,781,796,98.84
 S27600,Micro-LabSat,dead satellite,,Japan,2002-12-14,2002,2002-056,780,797,98.84
 S27601,H-2A F4 Stage 2,rocket stage,,Japan,2002-12-14,2002,2002-056,728,829,98.36
-S27602,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,827,35567,7.79
+S27602,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,827,35567,7.79
 S27603,NSS 6,dead satellite,,Netherlands,2002-12-17,2002,2002-057,36051,36169,5.87
 S27604,Ariane H10-3 V156,rocket stage,,France,2002-12-17,2002,2002-057,322,32366,7.08
 S27605,AATiS-OSCAR-49,dead satellite,,Germany,2002-12-20,2002,2002-058,582,678,64.55
@@ -7961,29 +7946,29 @@ S27618,Kosmos-2395,dead satellite,,Russia,2002-12-25,2002,2002-060,19123,19136,6
 S27619,Kosmos-2396,dead satellite,,Russia,2002-12-25,2002,2002-060,19098,19161,65.33
 S27620,Blok DM-2 No. 95L,rocket stage,,Russia,2002-12-25,2002,2002-060,19092,19111,65.29
 S27624,Star 37D motor slag?,fragment,Delta 57 Stage 3,United States,1968-07-04,1968,1968-055,719,4114,120.63
-S27625,deb Ariane V26,fragment,Ariane H10 V26 main deb,France,1988-10-28,1988,1988-098,830,39452,3.45
-S27626,deb Ariane V26,fragment,Ariane H10 V26 main deb,France,1988-10-28,1988,1988-098,1370,28808,4.02
+S27625,deb Ariane V26,fragment,Ariane H10 V26,France,1988-10-28,1988,1988-098,830,39452,3.45
+S27626,deb Ariane V26,fragment,Ariane H10 V26,France,1988-10-28,1988,1988-098,1370,28808,4.02
 S27628,deb S5M,fragment,Tsiklon-3 41-508 Stage 3,Russia,1987-08-18,1987,1987-068,895,932,82.52
 S27633,Briz-M No. 88504,rocket stage,,Russia,2002-12-29,2002,2002-062,7954,35604,17.72
 S27639,deb S5M,fragment,Tsiklon-3 41-508 Stage 3,Russia,1987-08-18,1987,1987-068,942,1039,82.51
 S27643,Chips,dead satellite,,United States,2003-01-13,2003,2003-002,393,403,94.04
 S27646,Briz-M DTB,part or cover,,Russia,2002-12-29,2002,2002-062,553,17158,49.51
 S27648,deb Ariane V10,fragment,Ariane H10 V10,France,1984-08-04,1984,1984-081,892,37827,5.79
-S27649,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1090,35672,8.59
-S27650,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,381,34872,7.93
+S27649,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1090,35672,8.59
+S27650,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,381,34872,7.93
 S27651,SORCE,dead satellite,,United States,2003-01-25,2003,2003-004,540,564,39.99
 S27652,Pegasus F32 Stage 3,rocket stage,,United States,2003-01-25,2003,2003-004,569,594,40
 S27653,deb PSLV-C3 PS4,fragment,PSLV-C3-PS4,India,2001-10-22,2001,2001-049,561,630,98.06
 S27655,deb PSLV-C3 PS4,fragment,PSLV-C3-PS4,India,2001-10-22,2001,2001-049,570,720,97.26
 S27658,deb Isis 2,part or cover,,Canada,1971-04-01,1971,1971-024,1317,1384,88.16
-S27659,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,766,34569,6.69
-S27660,deb Ariane V33,fragment,Ariane H10 V33 large deb,France,1989-08-08,1989,1989-062,469,33645,7.35
-S27661,deb Ariane V42,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,377,27929,5.41
-S27662,deb Ariane V42,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,388,20730,5.42
+S27659,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,766,34569,6.69
+S27660,deb Ariane V33,fragment,Ariane H10 V33,France,1989-08-08,1989,1989-062,469,33645,7.35
+S27661,deb Ariane V42,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,377,27929,5.41
+S27662,deb Ariane V42,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,388,20730,5.42
 S27664,XSS-10,dead satellite,,United States,2003-01-29,2003,2003-005,493,696,39.75
 S27665,Delta 295,rocket stage,,United States,2003-01-29,2003,2003-005,787,799,39.58
-S27669,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,214,11194,7.89
-S27673,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,580,28293,6.9
+S27669,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,214,11194,7.89
+S27673,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,580,28293,6.9
 S27676,deb CZ-4B Y1,fragment,CZ-4B Y1 Stage 3,China,1999-10-14,1999,1999-057,682,824,98.63
 S27677,deb CZ-4B Y1,fragment,CZ-4B Y1 Stage 3,China,1999-10-14,1999,1999-057,680,784,98.55
 S27678,deb CZ-4B Y1,fragment,CZ-4B Y1 Stage 3,China,1999-10-14,1999,1999-057,702,854,98.81
@@ -8012,7 +7997,7 @@ S27727,deb Delta 126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1
 S27728,deb Delta 126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1415,2071,102.42
 S27729,deb Delta 132,fragment,Delta 132,United States,1977-07-14,1977,1977-065,520,1036,28.64
 S27731,KM part,part or cover,,Japan,1978-09-16,1978,1978-087,252,9266,31.37
-S27732,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,859,40835,16.69
+S27732,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,859,40835,16.69
 S27733,deb Kosmos-1275,fragment,Kosmos-1275,Russia,1981-06-04,1981,1981-053,792,838,83.11
 S27734,deb Kosmos-1275,fragment,Kosmos-1275,Russia,1981-06-04,1981,1981-053,804,950,83.11
 S27735,deb Kosmos-1275,fragment,Kosmos-1275,Russia,1981-06-04,1981,1981-053,876,1011,83.05
@@ -8112,12 +8097,11 @@ S27950,Sylda 5 SY-13A,part or cover,,France,2003-09-27,2003,2003-043,666,35779,7
 S27951,Insat 3E,dead satellite,,India,2003-09-27,2003,2003-043,35567,35707,10.13
 S27952,ACU/ACY adapter,part or cover,,France,2003-09-27,2003,2003-043,679,35563,7.08
 S27953,Blok DM-SL No. 12L,rocket stage,,United States,2003-10-01,2003,2003-044,2312,35737,0.26
-S27954,Galaxy 13,dead satellite,,United States,2003-10-01,2003,2003-044,35770,35803,1.91
 S27958,deb DM2-26L SOZ-2,fragment,DM2-26L SOZ-2,Russia,1987-09-16,1987,1987-079,438,9969,65.19
 S28004,deb DM2-43L SOZ-1,fragment,DM2-43L SOZ-1,Russia,1988-09-16,1988,1988-085,837,4765,64.3
-S28039,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,1151,30978,7.03
-S28040,deb Ariane V42,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,1243,28884,7.46
-S28041,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,813,28450,6.83
+S28039,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,1151,30978,7.03
+S28040,deb Ariane V42,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,1243,28884,7.46
+S28041,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,813,28450,6.83
 S28042,deb 11S772,fragment,Zenit-2 No. 3-90 Stage 2,Russia,1992-12-25,1992,1992-093,793,896,70.87
 S28050,PSLV-C5 PS4,rocket stage,,India,2003-10-17,2003,2003-046,796,870,99.09
 S28051,Resourcesat,dead satellite,,India,2003-10-17,2003,2003-046,724,817,98.17
@@ -8167,7 +8151,6 @@ S28157,deb SSU?,part or cover,,United States,1983-02-09,1983,1983-008,900,1300,6
 S28158,DSP F22,dead satellite,,United States,2004-02-14,2004,2004-004,36114,36193,12.08
 S28160,IUS-10 SRM-1,rocket stage,,United States,2004-02-14,2004,2004-004,335,33759,28.61
 S28161,IUS-10 SRM-2,rocket stage,,United States,2004-02-14,2004,2004-004,35894,35934,12.44
-S28184,ABS-4,dead satellite,,Hong Kong,2004-03-13,2004,2004-007,35763,35809,6.52
 S28187,EUTELSAT 139 WEST A,dead satellite,,France,2004-03-15,2004,2004-008,36177,36228,6.32
 S28188,Briz-M DTB,part or cover,,Russia,2004-03-15,2004,2004-008,301,13184,49.48
 S28194,Raduga-1,dead satellite,,Russia,2004-03-27,2004,2004-010,35753,35806,13.9
@@ -8308,7 +8291,6 @@ S28520,GOES 7 AKM,part or cover,,United States,1987-02-26,1987,1987-022,31693,40
 S28522,Kosmos-3M 06-411 Stage 2,rocket stage,,Russia,2005-01-20,2005,2005-002,894,962,82.95
 S28523,MGU-250,dead satellite,,Russia,2005-01-20,2005,2005-002,907,963,82.95
 S28525,IUS-21 SRM-2 debris,fragment,IUS-21 SRM-2,United States,1999-04-09,1999,1999-017,600,34730,29.29
-S28526,NSS 10,dead satellite,,Netherlands,2005-02-03,2005,2005-003,35766,35806,6.92
 S28527,Briz-M No. 88511,rocket stage,,Russia,2005-02-03,2005,2005-003,6238,35473,20.24
 S28528,Briz-M DTB,part or cover,,Russia,2005-02-03,2005,2005-003,295,13650,49.55
 S28529,deb NOSS,part or cover,,United States,1984-02-05,1984,1984-012,830,1360,63.44
@@ -8330,21 +8312,21 @@ S28550,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-1
 S28551,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,437,20682,27.16
 S28552,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,486,28989,26.49
 S28553,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,586,29927,26.63
-S28556,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,969,40271,15.5
-S28557,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,619,40287,19.82
-S28562,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,450,33007,7.6
-S28563,deb Ariane V26,fragment,Ariane H10 V26 main deb,France,1988-10-28,1988,1988-098,893,38334,4.23
-S28564,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,878,35608,8.86
-S28565,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,490,33947,8.52
-S28566,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,747,35087,6.9
-S28567,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,525,34081,7.66
-S28569,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,664,34896,8.09
-S28570,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,688,35085,7.12
-S28573,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,644,30740,7.07
-S28574,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,491,26912,6.37
-S28575,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,825,28662,6.13
-S28576,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,839,28543,6.65
-S28577,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1086,35630,4.04
+S28556,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,969,40271,15.5
+S28557,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,619,40287,19.82
+S28562,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,450,33007,7.6
+S28563,deb Ariane V26,fragment,Ariane H10 V26,France,1988-10-28,1988,1988-098,893,38334,4.23
+S28564,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,878,35608,8.86
+S28565,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,490,33947,8.52
+S28566,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,747,35087,6.9
+S28567,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,525,34081,7.66
+S28569,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,664,34896,8.09
+S28570,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,688,35085,7.12
+S28573,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,644,30740,7.07
+S28574,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,491,26912,6.37
+S28575,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,825,28662,6.13
+S28576,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,839,28543,6.65
+S28577,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1086,35630,4.04
 S28582,deb DM2-63L SOZ-2,fragment,DM2-63L SOZ-2,Russia,1992-07-30,1992,1992-047,1007,10272,61.73
 S28584,deb DM2-63L SOZ-2,fragment,DM2-63L SOZ-2,Russia,1992-07-30,1992,1992-047,455,6206,64.87
 S28591,Burner 2A collision debris,fragment,Burner IIA,United States,1974-03-16,1974,1974-015,784,849,98.95
@@ -8380,7 +8362,6 @@ S28651,PSLV-C6 PS4,rocket stage,,India,2005-05-05,2005,2005-017,583,678,97.85
 S28654,NOAA 18,dead satellite,,United States,2005-05-20,2005,2005-018,836,856,98.8
 S28656,Briz-M No. 88507,rocket stage,,Russia,2004-03-15,2004,2004-008,4177,36766,12.24
 S28658,deb Transtage D-3,fragment,Transtage D-3,United States,1988-09-02,1988,1988-077,426,39163,27.2
-S28659,T8,dead satellite,,United States,2005-05-22,2005,2005-019,35773,35800,0.02
 S28660,Briz-M No. 88512,rocket stage,,Russia,2005-05-22,2005,2005-019,14837,35656,9.93
 S28661,Briz-M DTB,part or cover,,Russia,2005-05-22,2005,2005-019,280,18822,49.42
 S28662,deb Explorer 29,part or cover,,United States,1965-11-06,1965,1965-089,975,2162,59.4
@@ -8390,7 +8371,6 @@ S28672,NNS O-25 insulation?,fragment,NNS 30250-25,United States,1988-08-25,1988,
 S28673,NNS O-25 insulation?,fragment,NNS 30250-25,United States,1988-08-25,1988,1988-074,873,957,89.81
 S28675,NNS O-25 insulation?,fragment,NNS 30250-25,United States,1988-08-25,1988,1988-074,997,1113,90.01
 S28676,NNS O-25 insulation?,fragment,NNS 30250-25,United States,1988-08-25,1988,1988-074,1007,1142,89.96
-S28702,Galaxy 28,dead satellite,,United States,2005-06-23,2005,2005-022,35773,35800,3.79
 S28704,Blok DM-2 No. 103L,rocket stage,,Russia,2005-06-24,2005,2005-023,35581,35690,13.11
 S28706,deb S3M,fragment,Kosmos-3M 11-228 Stage 2,Russia,1990-02-27,1990,1990-017,879,991,83.09
 S28707,Ekspress AM-3,dead satellite,,Russia,2005-06-24,2005,2005-023,36111,36181,7.79
@@ -8459,7 +8439,6 @@ S28919,DM2-106L SOZ-1,part or cover,,Russia,2005-12-25,2005,2005-050,493,18978,6
 S28920,DM2-106L SOZ-2,part or cover,,Russia,2005-12-25,2005,2005-050,472,19137,65.35
 S28922,Giove A,dead satellite,,European Space Agency,2005-12-28,2005,2005-051,23294,23416,58.91
 S28923,Fregat No. 1009,rocket stage,,Russia,2005-12-28,2005,2005-051,23387,23483,59.01
-S28924,EUTELSAT 174A,dead satellite,,France,2005-12-29,2005,2005-052,35759,35814,4.7
 S28925,Briz-M No. 88514,rocket stage,,Russia,2005-12-29,2005,2005-052,6227,35300,19.45
 S28926,Briz-M DTB,part or cover,,Russia,2005-12-29,2005,2005-052,296,13623,49.52
 S28931,Daichi,dead satellite,,Japan,2006-01-24,2006,2006-002,658,661,98.16
@@ -8533,9 +8512,9 @@ S29011,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-1
 S29013,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,648,30258,26.67
 S29014,Ekran 2 debris,fragment,Ekran,Russia,1977-09-20,1977,1977-092,35744,35924,3.64
 S29019,US-A coolant,fragment,Kosmos-1176 reactor core,Russia,1980-04-29,1980,1980-034,843,908,64.83
-S29023,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,807,35610,8.39
-S29024,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,455,26775,6.88
-S29026,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1114,35498,3.84
+S29023,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,807,35610,8.39
+S29024,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,455,26775,6.88
+S29026,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1114,35498,3.84
 S29033,deb HAPS,fragment,Pegasus F05 Stage 4,United States,1994-05-19,1994,1994-029,536,746,81.96
 S29037,IUS-27 SRM-1 motor slag?,fragment,IUS-27 SRM-1,United States,1999-07-23,1999,1999-040,316,10717,28.47
 S29039,deb CZ-4B Y1,fragment,CZ-4B Y1 Stage 3,China,1999-10-14,1999,1999-057,606,671,98.32
@@ -8612,7 +8591,6 @@ S29216,CZ-4B sep motor cover,part or cover,,China,2002-05-15,2002,2002-024,836,1
 S29228,Resurs-DK,dead satellite,,Russia,2006-06-15,2006,2006-021,521,527,69.93
 S29230,Kazsat,dead satellite,,Kazakhstan,2006-06-17,2006,2006-022,36051,36108,12.2
 S29233,Blok DM3 No. 23L,rocket stage,,Russia,2006-06-17,2006,2006-022,35371,35792,12.74
-S29236,Galaxy 16,dead satellite,,United States,2006-06-18,2006,2006-023,35774,35798,0.01
 S29237,Blok DM-SL No. 21L,rocket stage,,United States,2006-06-18,2006,2006-023,2151,35667,1.08
 S29240,USA 187,dead satellite,,United States,2006-06-21,2006,2006-024,36211,36307,3.4
 S29241,USA 188,dead satellite,,United States,2006-06-21,2006,2006-024,35806,36538,10.29
@@ -8623,7 +8601,6 @@ S29254,Briz-M No. 88516,rocket stage,,Russia,2006-08-04,2006,2006-032,3813,35538
 S29256,Dnepr 06 Stage 3,rocket stage,,Russia,2006-07-12,2006,2006-029,514,1739,64.58
 S29261,Blok-ML,rocket stage,,Russia,2006-07-21,2006,2006-030,996,38514,61.74
 S29269,Briz-KM No. 72504,rocket stage,,Russia,2006-07-28,2006,2006-031,478,621,98.29
-S29270,EUTELSAT 33F,dead satellite,,France,2006-08-04,2006,2006-032,35772,35801,2.15
 S29271,Briz-M DTB,part or cover,,Russia,2006-08-04,2006,2006-032,294,14560,49.5
 S29273,Syracuse 3B,dead satellite,,France,2006-08-11,2006,2006-033,36241,36267,3.41
 S29274,Ariane 5 L531 ESC-A,rocket stage,,France,2006-08-11,2006,2006-033,445,17807,5.87
@@ -9440,7 +9417,6 @@ S30789,deb ZY-1 01,fragment,Zi Yuan 1-01,China,1999-10-14,1999,1999-057,689,697,
 S30791,deb ZY-1 01,fragment,Zi Yuan 1-01,China,1999-10-14,1999,1999-057,658,668,98.52
 S30792,deb ZY-1 01,fragment,Zi Yuan 1-01,China,1999-10-14,1999,1999-057,761,772,98.84
 S30793,Insat 4B,dead satellite,,India,2007-03-11,2007,2007-007,36042,36208,6.58
-S30794,Skynet 5A,dead satellite,,United Kingdom,2007-03-11,2007,2007-007,35770,35802,5.78
 S30795,Ariane 5 L535 ESC-A,rocket stage,,France,2007-03-11,2007,2007-007,288,29697,4
 S30802,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,762,786,98.83
 S30803,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,774,926,99.22
@@ -10290,7 +10266,6 @@ S32287,DSP F23,dead satellite,,United States,2007-11-11,2007,2007-054,35741,3579
 S32288,Delta 329,rocket stage,,United States,2007-11-11,2007,2007-054,36003,38131,11.95
 S32289,Yaogan Weixing 3,dead satellite,,China,2007-11-11,2007,2007-055,592,594,97.8
 S32293,Star One C1,dead satellite,,Brazil,2007-11-14,2007,2007-056,36065,36192,5.25
-S32294,Skynet 5B,dead satellite,,United Kingdom,2007-11-14,2007,2007-056,35772,35801,5.73
 S32295,Ariane 5 L538 ESC-A,rocket stage,,France,2007-11-14,2007,2007-056,196,26830,6.21
 S32301,Briz-M No. 88523,rocket stage,,Russia,2007-11-17,2007,2007-057,6979,35304,17.95
 S32303,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,736,862,97.81
@@ -10414,8 +10389,6 @@ S32577,deb Delta 329,fragment,Delta 329,United States,2007-11-11,2007,2007-054,5
 S32705,Blok SO-L,rocket stage,,Russia,1977-09-22,1977,1977-093,24310,171384,52.32
 S32708,AMC 14,dead satellite,,United States,2008-03-14,2008,2008-011,35579,35916,24.23
 S32709,Briz-M No. 88525,rocket stage,,Russia,2008-03-14,2008,2008-011,623,26379,49.29
-S32729,T11,dead satellite,,United States,2008-03-19,2008,2008-013,35785,35787,0.02
-S32763,D1,dead satellite,,United States,2008-04-14,2008,2008-016,35776,35796,5.56
 S32769,Ariane 5 L539 ESC-A,rocket stage,,France,2008-04-18,2008,2008-018,259,29835,1.72
 S32779,Tian Lian 1-01,dead satellite,,China,2008-04-25,2008,2008-019,36556,36659,10.61
 S32781,Giove-B,dead satellite,,European Space Agency,2008-04-26,2008,2008-020,23806,23840,60.15
@@ -10438,10 +10411,9 @@ S32987,deb Satcom 3,fragment,Satcom 3,United States,1979-12-07,1979,1979-101,785
 S32989,deb Satcom 3,fragment,Satcom 3,United States,1979-12-07,1979,1979-101,8156,35004,10.41
 S32992,Unknown deb,fragment,Satcom 3,United States,1979-12-07,1979,1979-101,8932,35768,13.14
 S32993,deb Satcom 3,fragment,Satcom 3,United States,1979-12-07,1979,1979-101,9028,35020,7.34
-S32998,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,644,28290,5.55
-S32999,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,941,35550,3.8
+S32998,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,644,28290,5.55
+S32999,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,941,35550,3.8
 S33051,Zhongxing 9,dead satellite,,China,2008-06-09,2008,2008-028,36130,36240,1.44
-S33055,Skynet 5C,dead satellite,,United Kingdom,2008-06-12,2008,2008-030,35767,35805,4.28
 S33057,Ariane 5 L540 ESC-A,rocket stage,,France,2008-06-12,2008,2008-030,296,31434,1.62
 S33059,Blok DM-SLB No. 1TL,rocket stage,,United States,2008-04-28,2008,2008-022,34817,39521,14.03
 S33060,Orbcomm Q2,dead satellite,,United States,2008-06-19,2008,2008-031,614,621,48.44
@@ -10458,7 +10430,6 @@ S33111,Blok DM-2 No. 111L,rocket stage,,Russia,2008-06-26,2008,2008-033,35648,35
 S33153,Intelsat IS-25,dead satellite,,United States,2008-07-07,2008,2008-034,36115,36157,3.21
 S33154,Badr 6,dead satellite,,Arabsat (several countries),2008-07-07,2008,2008-034,36203,36236,3.37
 S33155,Sylda 5A,part or cover,,France,2008-07-07,2008,2008-034,145,1923,1.56
-S33207,Echostar XI,dead satellite,,United States,2008-07-16,2008,2008-035,35775,35798,1.5
 S33208,Blok DM-SL No. 28L,rocket stage,,United States,2008-07-16,2008,2008-035,675,35586,0.15
 S33272,Kosmos-2441,dead satellite,,Russia,2008-07-26,2008,2008-037,702,726,98.35
 S33275,AMC 21,dead satellite,,United Kingdom,2008-08-14,2008,2008-038,36117,36167,3.45
@@ -10487,7 +10458,6 @@ S33385,DM2-112L SOZ-2,part or cover,,Russia,2008-09-25,2008,2008-046,809,18790,6
 S33395,NNS O-23 insulation?,fragment,NNS 30230-12,United States,1988-04-26,1988,1988-033,1007,1286,90.33
 S33397,Dnepr 12 Stage 3,rocket stage,,Russia,2008-10-01,2008,2008-049,675,1167,98.77
 S33398,Dnepr plume shield,part or cover,,Russia,2008-10-01,2008,2008-049,576,603,98.83
-S33401,IBEX,dead satellite,,United States,2008-10-19,2008,2008-051,43842,312517,46.3
 S33406,PSLV-C11 PS4,rocket stage,,India,2008-10-22,2008,2008-052,263,18571,17.75
 S33409,Shi Jian 6/3A,dead satellite,,China,2008-10-25,2008,2008-053,538,566,97.84
 S33410,CZ-4B Y22 Stage 3,rocket stage,,China,2008-10-25,2008,2008-053,438,548,97.76
@@ -10502,7 +10472,6 @@ S33453,Ciel 2,dead satellite,,Canada,2008-12-10,2008,2008-063,36115,36164,3.29
 S33454,Briz-M DTB,part or cover,,Russia,2008-12-10,2008,2008-063,293,15587,49.41
 S33455,Briz-M No. 99503,rocket stage,,Russia,2008-12-10,2008,2008-063,5458,35373,18.67
 S33458,FY-2D imager cover?,part or cover,,China,2006-12-08,2006,2006-053,35651,35906,12
-S33459,EUTELSAT 50 WEST A,dead satellite,,France,2008-12-20,2008,2008-065,35771,35802,3.44
 S33460,EUTELSAT 12 WEST E,dead satellite,,France,2008-12-20,2008,2008-065,36201,36229,5.82
 S33461,Ariane 5 L543 ESC-A,rocket stage,,France,2008-12-20,2008,2008-065,234,18650,4.45
 S33462,Sylda 5A,part or cover,,France,2008-12-20,2008,2008-065,301,32668,4.01
@@ -10531,40 +10500,40 @@ S33512,Transtage 5 debris,fragment,Transtage 5,United States,1968-09-26,1968,196
 S33513,Transtage 5 debris,fragment,Transtage 5,United States,1968-09-26,1968,1968-081,35115,35835,2.45
 S33515,deb Isis 2,part or cover,,Canada,1971-04-01,1971,1971-024,1281,1330,88.15
 S33521,Star 27 S/N 0041,part or cover,,United States,1981-05-22,1981,1981-049,33510,49952,15.86
-S33533,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,552,34453,7.47
-S33534,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,490,34641,7.26
-S33535,deb Ariane V23,fragment,Ariane H10 V23 main deb,France,1988-05-17,1988,1988-040,429,33430,7.33
-S33536,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,1366,36493,5.93
-S33537,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,1091,36562,7.22
-S33538,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,575,35954,7.29
-S33539,deb Ariane V25,fragment,Ariane H10 V25 main deb,France,1988-09-08,1988,1988-081,796,36369,7.7
-S33541,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,789,35809,6.46
-S33542,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,729,35809,6.68
-S33543,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,584,35556,6.64
-S33544,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,399,34199,7.16
-S33545,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,424,34181,6.5
-S33546,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,709,35974,6.88
-S33547,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,616,33731,6.46
-S33548,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1163,35667,9.87
-S33551,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1412,35626,8.41
-S33556,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,633,34850,9.65
-S33557,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1150,35570,9.91
-S33558,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1157,35750,10.08
-S33560,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,794,35612,11
-S33561,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1099,35751,9.31
-S33562,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,930,35734,8.65
-S33563,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,861,35768,8.46
-S33567,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,792,35450,8.67
-S33568,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,424,35273,8.58
-S33569,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,706,35058,8.71
-S33574,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,647,35155,8.32
-S33578,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,457,35090,8.41
-S33579,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,895,35587,11.39
-S33581,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,615,34950,8.64
-S33582,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,4274,35661,8.4
-S33584,deb Ariane V30,fragment,Ariane H10 V30 main deb,France,1989-04-02,1989,1989-027,446,21152,5.94
-S33588,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,567,30508,7.08
-S33590,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,676,30318,7.69
+S33533,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,552,34453,7.47
+S33534,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,490,34641,7.26
+S33535,deb Ariane V23,fragment,Ariane H10 V23,France,1988-05-17,1988,1988-040,429,33430,7.33
+S33536,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,1366,36493,5.93
+S33537,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,1091,36562,7.22
+S33538,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,575,35954,7.29
+S33539,deb Ariane V25,fragment,Ariane H10 V25,France,1988-09-08,1988,1988-081,796,36369,7.7
+S33541,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,789,35809,6.46
+S33542,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,729,35809,6.68
+S33543,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,584,35556,6.64
+S33544,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,399,34199,7.16
+S33545,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,424,34181,6.5
+S33546,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,709,35974,6.88
+S33547,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,616,33731,6.46
+S33548,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1163,35667,9.87
+S33551,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1412,35626,8.41
+S33556,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,633,34850,9.65
+S33557,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1150,35570,9.91
+S33558,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1157,35750,10.08
+S33560,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,794,35612,11
+S33561,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1099,35751,9.31
+S33562,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,930,35734,8.65
+S33563,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,861,35768,8.46
+S33567,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,792,35450,8.67
+S33568,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,424,35273,8.58
+S33569,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,706,35058,8.71
+S33574,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,647,35155,8.32
+S33578,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,457,35090,8.41
+S33579,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,895,35587,11.39
+S33581,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,615,34950,8.64
+S33582,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,4274,35661,8.4
+S33584,deb Ariane V30,fragment,Ariane H10 V30,France,1989-04-02,1989,1989-027,446,21152,5.94
+S33588,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,567,30508,7.08
+S33590,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,676,30318,7.69
 S33591,NOAA 19,dead satellite,,United States,2009-02-06,2009,2009-005,837,857,98.93
 S33596,Ekspress MD-1,dead satellite,,Russia,2009-02-11,2009,2009-007,36076,36154,10.61
 S33598,Briz-M No. 99501,rocket stage,,Russia,2009-02-11,2009,2009-007,35685,37401,12.78
@@ -10812,10 +10781,10 @@ S34169,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-1
 S34170,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,565,19751,25.54
 S34174,Kosmos-1818 coolant,fragment,Kosmos-1818,Russia,1987-02-01,1987,1987-011,733,767,65
 S34175,Kosmos-1818 coolant,fragment,Kosmos-1818,Russia,1987-02-01,1987,1987-011,734,764,65
-S34178,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,931,35588,3.99
-S34179,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,994,35569,3.66
-S34180,deb Ariane V50,fragment,Ariane H10+ V50 large,France,1992-04-15,1992,1992-021,1173,35644,4.03
-S34181,deb Ariane V51,fragment,Ariane H10 V51 main deb,France,1992-07-09,1992,1992-041,421,31476,6.32
+S34178,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,931,35588,3.99
+S34179,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,994,35569,3.66
+S34180,deb Ariane V50,fragment,Ariane H10+ V50,France,1992-04-15,1992,1992-021,1173,35644,4.03
+S34181,deb Ariane V51,fragment,Ariane H10 V51,France,1992-07-09,1992,1992-041,421,31476,6.32
 S34184,deb Ariane V54,fragment,Ariane H10+ V54,France,1992-10-28,1992,1992-072,303,24368,7.07
 S34186,deb Ariane V54,fragment,Ariane H10+ V54,France,1992-10-28,1992,1992-072,381,29136,6.39
 S34189,deb Ariane V54,fragment,Ariane H10+ V54,France,1992-10-28,1992,1992-072,646,27953,2.93
@@ -11027,7 +10996,6 @@ S34913,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,760,
 S34918,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,655,695,74.06
 S34924,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,648,722,74.04
 S34926,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,625,718,86.13
-S34941,SES-7,dead satellite,,Gibraltar,2009-05-16,2009,2009-027,35778,35795,0.07
 S34942,Briz-M No. 99505,rocket stage,,Russia,2009-05-16,2009,2009-027,14232,35479,7.98
 S34944,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,685,998,73.75
 S34946,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,646,716,74.02
@@ -11205,7 +11173,7 @@ S35397,CZ-4B sep motor cover?,part or cover,,China,2007-09-19,2007,2007-042,542,
 S35400,deb S5M,fragment,Tsiklon-3 57-902 Stage 3,Russia,1991-09-28,1991,1991-068,1170,1464,82.92
 S35404,deb CZ-4,part or cover,,China,2002-05-15,2002,2002-024,787,863,98.79
 S35405,CZ-4B sep motor cover?,part or cover,,China,2002-05-15,2002,2002-024,744,915,98.87
-S35408,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,772,816,98.31
+S35408,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,772,816,98.31
 S35414,Jason impact debris,fragment,Jason,United States,2001-12-07,2001,2001-055,1146,1240,65.99
 S35415,Titan 4B deb,fragment,Titan 4B-28 Stage 2,United States,2000-08-17,2000,2000-047,547,625,68
 S35416,NNS O-18 insulation?,fragment,NNS 30180,United States,1968-03-02,1968,1968-012,989,1087,90.02
@@ -11236,11 +11204,9 @@ S35476,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,604,
 S35480,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,713,729,86.36
 S35484,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,439,442,86.34
 S35488,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,581,615,86.32
-S35491,EWS-G3,dead satellite,,United States,2009-06-27,2009,2009-033,35769,35801,2.18
 S35492,Delta 342,rocket stage,,United States,2009-06-27,2009,2009-033,6590,35122,13.74
 S35494,Briz-M No. 99506,rocket stage,,Russia,2009-06-30,2009,2009-034,3813,35889,22.73
 S35495,Briz-M DTB,part or cover,,Russia,2009-06-30,2009,2009-034,296,13046,49.58
-S35496,T1,dead satellite,,United States,2009-07-01,2009,2009-035,35774,35798,5.32
 S35499,Kosmos-2452,dead satellite,,Russia,2009-07-06,2009,2009-036,1480,1507,82.49
 S35501,Briz-KM No. 72510,rocket stage,,Russia,2009-07-06,2009,2009-036,1203,1506,82.49
 S35502,deb Transtage 8,fragment,Transtage 8,United States,1965-12-21,1965,1965-108,506,26990,26.81
@@ -11250,7 +11216,7 @@ S35505,deb Kosmos-917,fragment,Kosmos-917,Russia,1977-06-16,1977,1977-047,273,39
 S35506,deb Meteor-2,fragment,Meteor-2,Russia,1979-10-31,1979,1979-095,632,634,81.18
 S35507,deb Kosmos-1261,fragment,Kosmos-1261,Russia,1981-03-31,1981,1981-031,336,39732,60.83
 S35516,deb Meteor-2,part or cover,,Soviet Union,1982-12-14,1982,1982-116,785,881,81.25
-S35517,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,726,1289,98.91
+S35517,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,726,1289,98.91
 S35519,deb S5M ?,fragment,Tsiklon-3 41-508 Stage 3,Russia,1987-08-18,1987,1987-068,692,709,82.83
 S35520,deb S5M,fragment,Tsiklon-3 41-508 Stage 3,Russia,1987-08-18,1987,1987-068,931,945,82.55
 S35521,deb S5M,fragment,Tsiklon-3 41-508 Stage 3,Russia,1987-08-18,1987,1987-068,926,938,82.55
@@ -11321,7 +11287,6 @@ S35670,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,532,
 S35671,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,701,757,74.02
 S35674,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,634,767,74.06
 S35680,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,707,914,86.1
-S35681,GEOSAT-1,dead satellite,,Spain,2009-07-29,2009,2009-041,643,644,97.76
 S35682,DubaiSat-1,dead satellite,,United Arab Emirates,2009-07-29,2009,2009-041,636,651,98.03
 S35683,UK-DMC-2,dead satellite,,United Kingdom,2009-07-29,2009,2009-041,640,642,97.91
 S35684,exactView 4,dead satellite,,Canada,2009-07-29,2009,2009-041,585,647,98.13
@@ -11341,7 +11306,6 @@ S35718,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,641,
 S35721,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,666,870,73.95
 S35724,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,654,739,74.03
 S35744,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,631,658,86.33
-S35755,JCSAT RA,dead satellite,,United States,2009-08-21,2009,2009-044,35777,35796,0.01
 S35757,Ariane 5 L548 ESC-A,rocket stage,,France,2009-08-21,2009,2009-044,250,31778,1.49
 S35759,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,620,728,74.04
 S35764,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,605,641,74.02
@@ -11416,7 +11380,6 @@ S36008,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,681,
 S36011,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,736,765,86.34
 S36012,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,653,972,86.44
 S36028,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,516,533,86.31
-S36032,NSS 12,dead satellite,,Netherlands,2009-10-29,2009,2009-058,35779,35794,0.07
 S36034,Ariane 5 L550 ESC-A,rocket stage,,France,2009-10-29,2009,2009-058,170,19744,6.15
 S36038,PS adapter,part or cover,,Russia,2009-11-02,2009,2009-059,685,697,98.18
 S36039,Briz-KM No. 72513,rocket stage,,Russia,2009-11-02,2009,2009-059,493,665,98.35
@@ -11443,7 +11406,6 @@ S36095,Kosmos-2455,dead satellite,,Russia,2009-11-20,2009,2009-063,897,910,67.15
 S36098,Centaur AV-024,rocket stage,,United States,2009-11-23,2009,2009-064,6275,38855,22.34
 S36099,DMSP F-18 OLS Cover,part or cover,,United States,2009-10-18,2009,2009-057,742,756,98.64
 S36100,DMSP F-18 OLS Cooler Cover,part or cover,,United States,2009-10-18,2009,2009-057,775,790,98.47
-S36101,EUTELSAT 50A,dead satellite,,France,2009-11-24,2009,2009-065,35761,35811,0.98
 S36102,Briz-M No. 99509,rocket stage,,Russia,2009-11-24,2009,2009-065,3909,33145,20.4
 S36103,Briz-M DTB,part or cover,,Russia,2009-11-24,2009,2009-065,291,14822,49.32
 S36104,JSE kougaku-3 gouki,dead satellite,,Japan,2009-11-28,2009,2009-066,536,557,97.42
@@ -11458,7 +11420,6 @@ S36120,Delta 347,rocket stage,,United States,2009-12-14,2009,2009-071,2116,11084
 S36121,Yaogan Weixing 8,dead satellite,,China,2009-12-15,2009,2009-072,1226,1257,100.19
 S36123,CZ-4C Y4 Stage 3,rocket stage,,China,2009-12-15,2009,2009-072,969,1203,100.48
 S36125,Ariane 5 L532 EPS,rocket stage,,France,2009-12-18,2009,2009-073,613,645,98.02
-S36131,T12,dead satellite,,United States,2009-12-29,2009,2009-075,35786,35787,0.05
 S36133,Briz-M DTB,part or cover,,Russia,2009-12-29,2009,2009-075,450,14804,45.83
 S36142,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,797,1104,98.42
 S36147,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,755,1408,98.49
@@ -11584,7 +11545,6 @@ S36400,Kosmos-2459,dead satellite,,Russia,2010-03-01,2010,2010-007,19060,19196,6
 S36403,Blok DM-2 No. 116L,rocket stage,,Russia,2010-03-01,2010,2010-007,19062,19163,65.3
 S36406,DM2-116L SOZ-1,part or cover,,Russia,2010-03-01,2010,2010-007,719,18819,64.64
 S36407,DM2-116L SOZ-2,part or cover,,Russia,2010-03-01,2010,2010-007,722,18693,65.33
-S36411,EWS-G2,dead satellite,,United States,2010-03-04,2010,2010-008,35779,35795,1.78
 S36412,Delta 348,rocket stage,,United States,2010-03-04,2010,2010-008,6555,35208,13.35
 S36413,Yaogan Weixing 9,dead satellite,,China,2010-03-05,2010,2010-009,674,1501,63.36
 S36414,Yaogan Weixing 9 fu xing yi,dead satellite,,China,2010-03-05,2010,2010-009,673,1502,63.36
@@ -11606,12 +11566,10 @@ S36483,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051
 S36490,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,615,619,86.36
 S36493,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,655,671,86.36
 S36497,deb Iridium 33,fragment,Iridium 33,United States,1997-09-14,1997,1997-051,636,696,86.15
-S36499,Echostar XIV,dead satellite,,United States,2010-03-20,2010,2010-010,35777,35794,0.1
 S36500,Briz-M No. 99514,rocket stage,,Russia,2010-03-20,2010,2010-010,2592,33943,26.27
 S36501,Briz-M DTB,part or cover,,Russia,2010-03-20,2010,2010-010,302,12565,49.69
 S36509,Dnepr 14 Stage 3,rocket stage,,Russia,2010-04-08,2010,2010-013,715,1114,91.92
 S36510,Dnepr plume shield,part or cover,,Russia,2010-04-08,2010,2010-013,626,656,92.02
-S36516,SES-1,dead satellite,,United States,2010-04-24,2010,2010-016,35775,35798,0.01
 S36517,Briz-M No. 99512,rocket stage,,Russia,2010-04-24,2010,2010-016,28254,33615,8.25
 S36520,Kosmos-3M 81-707 Stage 2,rocket stage,,Russia,2010-04-27,2010,2010-017,970,1006,82.96
 S36528,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,725,846,74.01
@@ -11626,7 +11584,6 @@ S36557,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,587,
 S36558,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,693,710,74.04
 S36559,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,708,1085,74.12
 S36571,deb ALOS,fragment,Daichi,Japan,2006-01-24,2006,2006-002,608,609,98.07
-S36581,Astra 3B,dead satellite,,Luxembourg,2010-05-21,2010,2010-021,35782,35791,1.96
 S36583,Ariane 5 L551 ESC-A,rocket stage,,France,2010-05-21,2010,2010-021,276,31674,2.66
 S36586,Delta 349,rocket stage,,United States,2010-05-28,2010,2010-022,20482,21652,53.72
 S36587,Briz-M No. 99510,rocket stage,,Russia,2009-12-29,2009,2009-075,4881,35689,21.29
@@ -11837,10 +11794,8 @@ S37236,deb Kosmos-951,fragment,Kosmos-3M 82-436 Stage 2,Soviet Union,1977-09-13,
 S37237,Hylas,dead satellite,,United Kingdom,2010-11-26,2010,2010-065,35781,35792,6.13
 S37241,deb NOAA 11,fragment,NOAA-H AKM,United States,1988-09-24,1988,1988-089,780,810,98.97
 S37242,deb NOAA 11,fragment,NOAA-H AKM,United States,1988-09-24,1988,1988-089,777,793,98.54
-S37258,KA-SAT,dead satellite,,United States,2010-12-26,2010,2010-069,35777,35796,0.07
 S37259,Briz-M No. 99518,rocket stage,,Russia,2010-12-26,2010,2010-069,3231,33710,24.67
 S37260,Briz-M DTB,part or cover,,Russia,2010-12-26,2010,2010-069,333,13431,49.57
-S37264,Hispasat 30W-5,dead satellite,,Spain,2010-12-29,2010,2010-070,35772,35800,0.03
 S37266,Ariane 5 L557 ESC-A,rocket stage,,France,2010-12-29,2010,2010-070,265,31847,3.5
 S37269,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,716,864,74.17
 S37270,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,736,1319,73.93
@@ -11878,7 +11833,6 @@ S37380,Fastrac-OSCAR-70,dead satellite,,United States,2010-11-20,2010,2010-062,6
 S37381,Briz-M No. 88524,rocket stage,,Russia,2008-02-11,2008,2008-006,36211,38378,12.35
 S37385,CZ-3A Y19 Stage 3,rocket stage,,China,2011-04-09,2011,2011-013,1410,30135,55.49
 S37390,PSLV-C16 PS4,rocket stage,,India,2011-04-20,2011,2011-015,783,810,98.54
-S37392,Intelsat IS-28,dead satellite,,Luxembourg,2011-04-22,2011,2011-016,35770,35802,2.3
 S37394,Ariane 5 L558 ESC-A,rocket stage,,France,2011-04-22,2011,2011-016,240,25919,5.56
 S37400,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,724,1317,98.84
 S37404,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,751,814,98.46
@@ -12051,7 +12005,6 @@ S37735,CZ-2C Stage 2 motor cover,part or cover,,China,2011-07-06,2011,2011-030,4
 S37737,Tian Lian 1-02,dead satellite,,China,2011-07-11,2011,2011-032,36112,36184,6.03
 S37746,GSAT-12,dead satellite,,India,2011-07-15,2011,2011-034,36153,36221,5.8
 S37747,PSLV-C17 PS4,rocket stage,,India,2011-07-15,2011,2011-034,293,18523,17.87
-S37748,SES-3,dead satellite,,United States,2011-07-15,2011,2011-035,35769,35804,1.82
 S37750,Briz-M DTB,part or cover,,Russia,2011-07-15,2011,2011-035,573,24701,45.39
 S37751,Briz-M No. 99519,rocket stage,,Russia,2011-07-15,2011,2011-035,29635,35611,9.69
 S37754,Delta 355,rocket stage,,United States,2011-07-16,2011,2011-036,20142,22136,57
@@ -12070,7 +12023,6 @@ S37787,SES-3 payload adapter,part or cover,,United States,2011-07-15,2011,2011-0
 S37788,Edusat,dead satellite,,Italy,2011-08-17,2011,2011-044,616,662,98.26
 S37791,Rasat,dead satellite,,Türkiye,2011-08-17,2011,2011-044,652,680,98.05
 S37792,exactView 5,dead satellite,,Canada,2011-08-17,2011,2011-044,587,662,98.26
-S37793,Myriota 2,dead satellite,,Australia,2011-08-17,2011,2011-044,608,668,98.23
 S37794,Sich-2,dead satellite,,Ukraine,2011-08-17,2011,2011-044,666,681,97.86
 S37795,Dnepr 17 DS,rocket stage,,Russia,2011-08-17,2011,2011-044,690,1293,98.22
 S37796,Dnepr Platform A/Fairing,part or cover,,Russia,2011-08-17,2011,2011-044,667,684,97.98
@@ -12079,13 +12031,10 @@ S37804,Zhongxing 1A,dead satellite,,China,2011-09-18,2011,2011-047,35832,35866,4
 S37806,Kosmos-2473,dead satellite,,Russia,2011-09-20,2011,2011-048,35739,35797,6.06
 S37807,Briz-M No. 88529,rocket stage,,Russia,2011-09-20,2011,2011-048,33774,35632,10.42
 S37808,Briz-M DTB,part or cover,,Russia,2011-09-20,2011,2011-048,866,35041,48.06
-S37809,SES-2,dead satellite,,United States,2011-09-21,2011,2011-049,35773,35800,0.55
 S37811,Ariane 5 L561 ESC-A,rocket stage,,France,2011-09-21,2011,2011-049,242,29237,2.77
 S37813,JSE kougaku 4 gouki,dead satellite,,Japan,2011-09-23,2011,2011-050,521,531,98.05
-S37816,EUTELSAT 7 WEST A,dead satellite,,France,2011-09-24,2011,2011-051,35765,35808,0.06
 S37817,Blok DM-SL No. 31L,rocket stage,,United States,2011-09-24,2011,2011-051,1618,35518,0.79
 S37818,TacSat-4,dead satellite,,United States,2011-09-27,2011,2011-052,373,12003,62.88
-S37826,QuetzSat-1,dead satellite,,Mexico,2011-09-29,2011,2011-054,35773,35799,0.02
 S37827,Briz-M No. 99524,rocket stage,,Russia,2011-09-29,2011,2011-054,5069,34077,16.99
 S37828,Briz-M DTB,part or cover,,Russia,2011-09-29,2011,2011-054,302,16482,49.39
 S37829,Kosmos-2474,dead satellite,,Russia,2011-10-02,2011,2011-055,19100,19159,65.41
@@ -12093,7 +12042,6 @@ S37830,Fregat No. 1045,rocket stage,,Russia,2011-10-02,2011,2011-055,19207,19625
 S37831,deb NOAA 12,fragment,NOAA 12,United States,1991-05-14,1991,1991-032,584,586,98.11
 S37832,deb NOAA 12,fragment,NOAA 12,United States,1991-05-14,1991,1991-032,681,689,98.26
 S37835,Blok DM-SLB No. 5L,rocket stage,,Russia,2011-10-05,2011,2011-056,5252,35787,19.38
-S37836,EUTELSAT 16A,dead satellite,,France,2011-10-07,2011,2011-057,35832,35888,0.35
 S37840,VesselSat1,dead satellite,,Luxembourg,2011-10-12,2011,2011-058,844,864,19.96
 S37842,PSLV-C18 PS4,rocket stage,,India,2011-10-12,2011,2011-058,776,861,19.79
 S37844,Briz-M No. 99521,rocket stage,,Russia,2011-10-19,2011,2011-059,1846,34263,31.03
@@ -12183,7 +12131,6 @@ S38068,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,751,
 S38071,Delta 358,rocket stage,,United States,2012-01-20,2012,2012-003,493,62535,23.55
 S38072,FG-36 AKM,part or cover,,China,2012-01-13,2012,2012-002,35762,36304,9.61
 S38077,LARES,dead satellite,,Italy,2012-02-13,2012,2012-006,1435,1452,69.49
-S38087,SES-4,dead satellite,,Netherlands,2012-02-14,2012,2012-007,35776,35796,0.02
 S38088,Briz-M No. 99526,rocket stage,,Russia,2012-02-14,2012,2012-007,3063,33813,25.43
 S38089,Briz-M DTB,part or cover,,Russia,2012-02-14,2012,2012-007,304,13359,49.57
 S38094,Centaur AV-030,rocket stage,,United States,2012-02-24,2012,2012-009,3258,35208,18.56
@@ -12533,7 +12480,6 @@ S38702,Transtage 5 debris,fragment,Transtage 5,United States,1968-09-26,1968,196
 S38703,Transtage 5 debris,fragment,Transtage 5,United States,1968-09-26,1968,1968-081,33436,35367,3.34
 S38704,Transtage 5 debris,fragment,Transtage 5,United States,1968-09-26,1968,1968-081,34373,36139,4.58
 S38705,Transtage 5 debris,fragment,Transtage 5,United States,1968-09-26,1968,1968-081,34136,36432,3.63
-S38709,Myriota 1,dead satellite,,Australia,2012-07-22,2012,2012-039,800,815,99
 S38711,MKA-PN1,dead satellite,,Russia,2012-07-22,2012,2012-039,798,814,98.99
 S38717,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,780,858,99.14
 S38722,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,578,752,99.36
@@ -12609,7 +12555,6 @@ S38980,Briz-M No. 99533,rocket stage,,Russia,2012-11-02,2012,2012-061,29767,3558
 S38993,Ariane 5 L566 ESC-A,rocket stage,,France,2012-11-10,2012,2012-062,213,29716,2.61
 S38995,Meridian No. 16L,dead satellite,,Russia,2012-11-14,2012,2012-063,532,39834,63.26
 S38996,Fregat No. 1034,rocket stage,,Russia,2012-11-14,2012,2012-063,584,39876,63.54
-S39008,Echostar XVI,dead satellite,,United States,2012-11-20,2012,2012-065,35778,35795,0.02
 S39009,Briz-M DTB,part or cover,,Russia,2012-11-20,2012,2012-065,1302,35427,30.77
 S39010,Briz-M No. 99528,rocket stage,,Russia,2012-11-20,2012,2012-065,335,11596,49.69
 S39011,Yaogan Weixing 16,dead satellite,,China,2012-11-25,2012,2012-066,751,1425,63.35
@@ -12620,7 +12565,6 @@ S39015,Subsatellite cover?,part or cover,,China,2012-11-25,2012,2012-066,748,143
 S39016,Subsatellite cover?,part or cover,,China,2012-11-25,2012,2012-066,746,1432,63.35
 S39021,Blok DM-SL No. 34L,rocket stage,,United States,2012-12-03,2012,2012-069,1413,35488,0.91
 S39023,Briz-M No. 99535,rocket stage,,Russia,2012-12-08,2012,2012-070,3018,35743,26.25
-S39034,Skynet 5D,dead satellite,,United Kingdom,2012-12-19,2012,2012-075,35770,35803,0.16
 S39036,Ariane 5 L567 ESC-A,rocket stage,,France,2012-12-19,2012,2012-075,255,32992,2.22
 S39046,deb DMSP F-9,fragment,DMSP F-9,United States,1988-02-03,1988,1988-006,749,847,98.63
 S39052,deb CZ-4B Y1,fragment,CZ-4B Y1 Stage 3,China,1999-10-14,1999,1999-057,539,618,98.72
@@ -12639,15 +12583,14 @@ S39097,deb Delta 98,fragment,Delta 98,United States,1973-11-06,1973,1973-086,150
 S39098,deb Delta 132,fragment,Delta 132,United States,1977-07-14,1977,1977-065,492,1238,29.03
 S39100,deb Delta 132,fragment,Delta 132,United States,1977-07-14,1977,1977-065,438,891,29.27
 S39102,deb Delta 132,fragment,Delta 132,United States,1977-07-14,1977,1977-065,542,1955,28.99
-S39103,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,728,759,98.22
-S39105,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,766,933,98.55
-S39106,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,779,871,98.38
-S39107,deb Ariane V16,fragment,Ariane H8 V16 main deb,France,1986-02-22,1986,1986-019,746,962,98.64
+S39103,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,728,759,98.22
+S39105,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,766,933,98.55
+S39106,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,779,871,98.38
+S39107,deb Ariane V16,fragment,Ariane H8 V16,France,1986-02-22,1986,1986-019,746,962,98.64
 S39109,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,611,693,74.04
 S39110,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,583,714,73.96
 S39114,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,732,814,99.01
 S39119,deb Blits,fragment,Blits,Russia,2009-09-17,2009,2009-049,812,819,98.8
-S39122,EUTELSAT 117 WEST A,dead satellite,,Mexico,2013-03-26,2013,2013-012,35774,35799,0.02
 S39123,Briz-M No. 99536,rocket stage,,Russia,2013-03-26,2013,2013-012,5431,34092,17.87
 S39124,Briz-M DTB,part or cover,,Russia,2013-03-26,2013,2013-012,277,16873,49.49
 S39128,Briz-M No. 99538,rocket stage,,Russia,2013-04-15,2013,2013-014,7905,34326,15.8
@@ -12659,19 +12602,13 @@ S39158,CZ-3B Y25 Stage 3,rocket stage,,China,2013-05-01,2013,2013-020,179,18123,
 S39159,PROBA-V,dead satellite,,European Space Agency,2013-05-07,2013,2013-021,810,815,98.39
 S39161,ESTCube-1,dead satellite,,Estonia,2013-05-07,2013,2013-021,616,630,97.7
 S39162,VESPA Upper Part,part or cover,,European Space Agency,2013-05-07,2013,2013-021,641,758,98.82
-S39163,EUTELSAT 16D,dead satellite,,France,2013-05-14,2013,2013-022,35776,35796,0.07
 S39164,Briz-M No. 99539,rocket stage,,Russia,2013-05-14,2013,2013-022,5834,34242,17.44
 S39165,Briz-M DTB,part or cover,,Russia,2013-05-14,2013,2013-022,318,16994,49.49
 S39167,Centaur AV-039,rocket stage,,United States,2013-05-15,2013,2013-023,20528,21454,55.04
 S39169,Delta 362,rocket stage,,United States,2013-05-25,2013,2013-024,654,65858,26.61
-S39172,SES-6,dead satellite,,United States,2013-06-03,2013,2013-026,35776,35797,0.02
 S39173,Briz-M No. 99541,rocket stage,,Russia,2013-06-03,2013,2013-026,2854,63423,26.31
 S39174,Briz-M DTB,part or cover,,Russia,2013-06-03,2013,2013-026,345,14517,50.72
 S39177,Kosmos-2486,dead satellite,,Russia,2013-06-07,2013,2013-028,696,713,98.04
-S39188,O3b M005,dead satellite,,United Kingdom,2013-06-25,2013,2013-031,8062,8069,0.04
-S39189,O3b M004,dead satellite,,United Kingdom,2013-06-25,2013,2013-031,8061,8070,0.04
-S39190,O3b M002,dead satellite,,United Kingdom,2013-06-25,2013,2013-031,8062,8069,0.05
-S39191,O3b M001,dead satellite,,United Kingdom,2013-06-25,2013,2013-031,8060,8071,0.04
 S39192,Fregat-MT No. 1041,rocket stage,,Russia,2013-06-25,2013,2013-031,7663,7691,0.14
 S39198,Pegasus F42 Stage 3,rocket stage,,United States,2013-06-28,2013,2013-033,594,623,97.89
 S39200,PSLV-C22 PS4,rocket stage,,India,2013-07-01,2013,2013-034,239,17959,17.83
@@ -12690,7 +12627,6 @@ S39224,CZ-2C Stage 2 motor cover,part or cover,,China,2013-07-15,2013,2013-035,6
 S39225,CZ-2C Stage 2 motor cover,part or cover,,China,2013-07-15,2013,2013-035,663,887,98.24
 S39228,Dnepr 18 DS,rocket stage,,Russia,2013-08-22,2013,2013-042,539,1187,97.49
 S39231,deb SJ-15?,part or cover,,China,2013-07-19,2013,2013-037,659,999,98.06
-S39233,Es'hail-1,dead satellite,,Qatar,2013-08-29,2013,2013-044,35775,35797,0.05
 S39235,Ariane 5 L570 ESC-A,rocket stage,,France,2013-08-29,2013,2013-044,249,31274,3.93
 S39236,Sylda 5,part or cover,,France,2013-08-29,2013,2013-044,264,16779,3.63
 S39238,Blok DM-SLB No. 6L,rocket stage,,Russia,2013-08-31,2013,2013-045,2872,35781,27
@@ -12775,13 +12711,11 @@ S39362,Briz-M DTB,part or cover,,Russia,2013-10-25,2013,2013-058,332,14342,49.51
 S39371,PSLV-C25 PS4,rocket stage,,India,2013-11-05,2013,2013-060,244,20699,19.26
 S39376,Briz-M No. 88532,rocket stage,,Russia,2013-11-11,2013,2013-062,33763,35671,9.82
 S39411,CZ-4C Y14 Stage 3,rocket stage,,China,2013-11-20,2013,2013-065,990,1201,100.44
-S39416,exactView 5R,dead satellite,,Canada,2013-11-21,2013,2013-066,568,615,97.8
 S39420,OPTOS,dead satellite,,Spain,2013-11-21,2013,2013-066,570,734,97.65
 S39421,Unisat-5,dead satellite,,Italy,2013-11-21,2013,2013-066,527,568,97.73
 S39422,STSat-3,dead satellite,,South Korea,2013-11-21,2013,2013-066,547,563,97.65
 S39423,WNISAT-1,dead satellite,,Japan,2013-11-21,2013,2013-066,583,813,97.74
 S39424,CINEMA 2,dead satellite,,South Korea,2013-11-21,2013,2013-066,562,664,97.9
-S39425,exactView 12,dead satellite,,Canada,2013-11-21,2013,2013-066,572,636,97.85
 S39426,CINEMA 3,dead satellite,,South Korea,2013-11-21,2013,2013-066,571,695,97.84
 S39429,Dove-3,dead satellite,,United States,2013-11-21,2013,2013-066,559,718,97.64
 S39432,ICUBE-1,dead satellite,,Pakistan,2013-11-21,2013,2013-066,464,485,97.58
@@ -12831,8 +12765,6 @@ S39608,deb Meteor-2,fragment,Meteor-2,Russia,1979-10-31,1979,1979-095,734,754,81
 S39609,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1249,1288,90.26
 S39612,Ekspress-AT1,dead satellite,,Russia,2014-03-15,2014,2014-010,35765,35792,0.75
 S39614,Briz-M No. 99545,rocket stage,,Russia,2014-03-15,2014,2014-010,35756,41730,11.48
-S39616,Hispasat 74W-1,dead satellite,,Spain,2014-03-22,2014,2014-011,35769,35804,0.06
-S39617,Astra 3C,dead satellite,,Luxembourg,2014-03-22,2014,2014-011,35771,35801,0.05
 S39618,Ariane 5 L571 ESC-A,rocket stage,,France,2014-03-22,2014,2014-011,238,31647,3.33
 S39621,Fregat No. 112-01,rocket stage,,Russia,2014-03-23,2014,2014-012,19305,19632,65.32
 S39625,CZ-2C Y27 Stage 2,rocket stage,,China,2014-03-31,2014,2014-014,396,474,98.36
@@ -13058,12 +12990,9 @@ S39999,SEVIRI Entry Baffle Cover,part or cover,,Eumetsat (several countries),200
 S40000,FY-2C imager cover?,part or cover,,China,2004-10-19,2004,2004-042,34941,36617,12.64
 S40002,Fregat No. 112-02,rocket stage,,Russia,2014-06-14,2014,2014-032,19247,19651,65.32
 S40011,Hodoyoshi-4,dead satellite,,Japan,2014-06-19,2014,2014-033,585,619,97.55
-S40013,GEOSAT-2,dead satellite,,Spain,2014-06-19,2014,2014-033,583,586,97.55
 S40014,Tita,dead satellite,,Argentina,2014-06-19,2014,2014-033,496,531,98.04
 S40015,Hodoyoshi-3,dead satellite,,Japan,2014-06-19,2014,2014-033,587,635,97.66
 S40017,TabletSat-Aurora,dead satellite,,Russia,2014-06-19,2014,2014-033,499,512,98.01
-S40018,Myriota 4,dead satellite,,Australia,2014-06-19,2014,2014-033,601,692,97.93
-S40019,exactView 13,dead satellite,,Canada,2014-06-19,2014,2014-033,602,713,97.99
 S40022,PACE,dead satellite,,Belgium,2014-06-19,2014,2014-033,525,532,98.12
 S40028,POPSAT-HIP1,dead satellite,,Singapore,2014-06-19,2014,2014-033,510,517,98.09
 S40030,DTUSat-2,dead satellite,,Denmark,2014-06-19,2014,2014-033,510,519,98.09
@@ -13083,13 +13012,8 @@ S40063,Gonets-M No. 20L,dead satellite,,Russia,2014-07-03,2014,2014-036,1476,151
 S40064,Briz-KM No. 72522,rocket stage,,Russia,2014-07-03,2014,2014-036,1156,1512,82.51
 S40070,Vernov,dead satellite,,Russia,2014-07-08,2014,2014-037,614,798,98.1
 S40073,M3MSat Mass Mock-up,dead satellite,,Canada,2014-07-08,2014,2014-037,614,624,98.4
-S40075,AISSAT-2,dead satellite,,Norway,2014-07-08,2014,2014-037,581,588,98.43
 S40076,TDS-1,dead satellite,,United Kingdom,2014-07-08,2014,2014-037,515,522,98.38
 S40078,Upper frame adapter,part or cover,,Russia,2014-07-08,2014,2014-037,614,798,98.09
-S40079,O3b M003,dead satellite,,United Kingdom,2014-07-10,2014,2014-038,8059,8072,0.05
-S40080,O3b M007,dead satellite,,United Kingdom,2014-07-10,2014,2014-038,8063,8068,0.04
-S40081,O3b M006,dead satellite,,United Kingdom,2014-07-10,2014,2014-038,8062,8069,0.04
-S40082,O3b M008,dead satellite,,United Kingdom,2014-07-10,2014,2014-038,8061,8069,0.04
 S40083,Fregat-MT No. 1032,rocket stage,,Russia,2014-07-10,2014,2014-038,7661,7688,0.07
 S40088,Orbcomm FM106,dead satellite,,United States,2014-07-14,2014,2014-040,647,669,47.06
 S40089,Orbcomm FM111,dead satellite,,United States,2014-07-14,2014,2014-040,580,618,47
@@ -13198,7 +13122,6 @@ S40303,Dnepr 21 DS,rocket stage,,Russia,2014-11-06,2014,2014-070,483,1920,97.14
 S40316,Fregat No. 1044,rocket stage,,Russia,2014-11-30,2014,2014-075,19384,19600,63.55
 S40317,deb Meteor-2,fragment,Meteor-2,Russia,1984-07-05,1984,1984-072,885,902,82.52
 S40318,deb Meteor-2,fragment,Meteor-2,Russia,1984-07-05,1984,1984-072,893,917,82.53
-S40333,T14,dead satellite,,United States,2014-12-06,2014,2014-078,35785,35789,0.02
 S40334,Ariane 5 L575 ESC-A,rocket stage,,France,2014-12-06,2014,2014-078,205,27894,6.19
 S40337,CZ-4B Y32 Stage 3,rocket stage,,China,2014-12-07,2014,2014-079,450,643,98.47
 S40338,Yaogan Weixing 25,dead satellite,,China,2014-12-10,2014,2014-080,802,1375,63.38
@@ -13208,10 +13131,6 @@ S40341,CZ-4C Y17 Stage 3,rocket stage,,China,2014-12-10,2014,2014-080,588,1411,6
 S40342,deb YW-25,part or cover,,China,2014-12-10,2014,2014-080,797,1386,63.38
 S40343,deb YW-25,part or cover,,China,2014-12-10,2014,2014-080,794,1387,63.38
 S40346,Briz-M No. 99551,rocket stage,,Russia,2014-12-15,2014,2014-082,30337,35551,9.04
-S40348,O3b M010,dead satellite,,United Kingdom,2014-12-18,2014,2014-083,8062,8069,0.06
-S40349,O3b M011,dead satellite,,United Kingdom,2014-12-18,2014,2014-083,8063,8068,0.04
-S40350,O3b M012,dead satellite,,United Kingdom,2014-12-18,2014,2014-083,8062,8069,0.05
-S40351,O3b M009,dead satellite,,United Kingdom,2014-12-18,2014,2014-083,8062,8069,0.04
 S40352,Fregat-MT No. 133-01,rocket stage,,Russia,2014-12-18,2014,2014-083,7673,7692,0.12
 S40358,Kosmos-2502,dead satellite,,Russia,2014-12-25,2014,2014-086,898,903,67.15
 S40365,Briz-M No. 99552,rocket stage,,Russia,2014-12-27,2014,2014-089,3468,33790,23.47
@@ -13265,10 +13184,6 @@ S40477,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,7
 S40478,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,786,882,99.01
 S40479,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,813,818,98.75
 S40480,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,655,700,98.71
-S40482,MMS 1,dead satellite,,United States,2015-03-13,2015,2015-011,11122,171188,73.52
-S40483,MMS 2,dead satellite,,United States,2015-03-13,2015,2015-011,11123,171186,73.52
-S40484,MMS 3,dead satellite,,United States,2015-03-13,2015,2015-011,11105,171204,73.53
-S40485,MMS 4,dead satellite,,United States,2015-03-13,2015,2015-011,11108,171201,73.5
 S40487,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,784,858,99.04
 S40489,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,675,716,98.73
 S40490,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,808,1031,98.78
@@ -13336,7 +13251,6 @@ S40646,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,
 S40647,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,1055,1112,100.27
 S40648,Nimbus 2 debris,fragment,Nimbus 2,United States,1966-05-15,1966,1966-040,1040,1098,100.2
 S40649,deb Delta 4,fragment,Delta 371,United States,2015-03-25,2015,2015-013,1124,20359,52.88
-S40663,T15,dead satellite,,United States,2015-05-27,2015,2015-026,35784,35789,0.03
 S40665,Ariane 5 L577 ESC-A,rocket stage,,France,2015-05-27,2015,2015-026,274,29901,3.66
 S40673,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,799,832,98.69
 S40676,deb DMSP F-13,fragment,DMSP F-13,United States,1995-03-24,1995,1995-015,746,755,98.67
@@ -13383,17 +13297,17 @@ S40769,deb Delta 126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1
 S40771,deb Delta 126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1495,1516,102.22
 S40772,deb Delta 126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1508,1809,102.31
 S40773,deb Delta 126,fragment,Delta 126,United States,1976-07-29,1976,1976-077,1494,1626,102.5
-S40774,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,458,20186,18.58
-S40775,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,596,37394,16.52
-S40776,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,673,35845,17.91
-S40778,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,579,13509,17.95
-S40779,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,589,38525,18.23
-S40780,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,572,20751,19.2
-S40781,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,492,25900,19
-S40783,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,743,35696,7.01
-S40785,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,484,33573,7.97
-S40787,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,690,35712,7.76
-S40788,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,458,23093,8.72
+S40774,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,458,20186,18.58
+S40775,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,596,37394,16.52
+S40776,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,673,35845,17.91
+S40778,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,579,13509,17.95
+S40779,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,589,38525,18.23
+S40780,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,572,20751,19.2
+S40781,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,492,25900,19
+S40783,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,743,35696,7.01
+S40785,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,484,33573,7.97
+S40787,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,690,35712,7.76
+S40788,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,458,23093,8.72
 S40789,deb Briz,fragment,Briz-K No. 45004,Russia,1994-12-26,1994,1994-085,1368,1717,64.74
 S40792,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,646,669,74.04
 S40793,deb Kosmos-2251,fragment,Kosmos-2251,Russia,1993-06-16,1993,1993-036,717,1024,73.98
@@ -13548,7 +13462,7 @@ S41103,Zhongxing 1C,dead satellite,,China,2015-12-09,2015,2015-073,36066,36130,7
 S41106,Fregat-SB No. 222-02,rocket stage,,Russia,2015-12-11,2015,2015-074,34246,35888,8.57
 S41108,Fregat SBB,part or cover,,Russia,2015-12-11,2015,2015-074,248,1637,50.27
 S41117,deb Kosmos-1217,fragment,Kosmos-1217,Russia,1980-10-24,1980,1980-085,2661,37902,68.03
-S41118,deb Ariane V42,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,625,28722,3.62
+S41118,deb Ariane V42,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,625,28722,3.62
 S41119,deb CZ-3B Y21,fragment,CZ-3B Y21 Stage 3,China,2011-12-19,2011,2011-077,1653,44950,22.6
 S41122,Briz-M No. 88533,rocket stage,,Russia,2015-12-13,2015,2015-075,33209,35999,8.91
 S41126,deb NOAA 16,fragment,NOAA 16,United States,2000-09-21,2000,2000-055,796,890,98.77
@@ -13909,7 +13823,6 @@ S41929,Yuanzheng-1 Y1,rocket stage,,China,2015-03-30,2015,2015-019,22960,162025,
 S41941,H-2A F32 Stage 2,rocket stage,,Japan,2017-01-24,2017,2017-005,362,34710,20.42
 S41946,Ariane 5 L588 ESC-A,rocket stage,,France,2017-02-14,2017,2017-007,306,33723,3.56
 S41947,Sylda 5C,part or cover,,France,2017-02-14,2017,2017-007,222,8753,3.96
-S42070,Echostar 23,dead satellite,,United States,2017-03-16,2017,2017-014,35778,35795,0.02
 S42078,deb Delta 62,fragment,Delta 62,United States,1968-12-15,1968,1968-114,1441,1486,101.54
 S42079,deb Delta 62,fragment,Delta 62,United States,1968-12-15,1968,1968-114,1315,1815,102.05
 S42080,deb Delta 62,fragment,Delta 62,United States,1968-12-15,1968,1968-114,1456,1562,101.84
@@ -14180,11 +14093,11 @@ S42477,deb CZ-3C Y6,fragment,CZ-3C Y6 Stage 3,China,2012-02-24,2012,2012-008,353
 S42478,deb CZ-3C Y6,fragment,CZ-3C Y6 Stage 3,China,2012-02-24,2012,2012-008,1098,35414,21.17
 S42480,deb CZ-3C Y6,fragment,CZ-3C Y6 Stage 3,China,2012-02-24,2012,2012-008,1015,35655,21.77
 S42481,deb CZ-3C Y6,fragment,CZ-3C Y6 Stage 3,China,2012-02-24,2012,2012-008,1186,35319,23.19
-S42482,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,587,34189,10.45
-S42483,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1073,35693,9.01
-S42485,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1804,35723,9.23
-S42488,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,864,35949,9.2
-S42489,deb Ariane V28,fragment,Ariane H10 V28 main deb,France,1989-01-27,1989,1989-006,1562,35630,9.8
+S42482,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,587,34189,10.45
+S42483,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1073,35693,9.01
+S42485,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1804,35723,9.23
+S42488,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,864,35949,9.2
+S42489,deb Ariane V28,fragment,Ariane H10 V28,France,1989-01-27,1989,1989-006,1562,35630,9.8
 S42490,deb Agena D,fragment,Agena D 6231,United States,1970-04-08,1970,1970-025,972,1145,99.95
 S42491,deb Agena D,fragment,Agena D 6231,United States,1970-04-08,1970,1970-025,1001,1015,99.99
 S42492,deb Agena D,fragment,Agena D 6231,United States,1970-04-08,1970,1970-025,1019,1029,99.27
@@ -14416,7 +14329,6 @@ S43146,Ludi Kancha Weixing san hao,dead satellite,,China,2018-01-13,2018,2018-00
 S43151,deb Meteor,fragment,Meteor-2,Russia,1985-12-26,1985,1985-119,887,931,82.54
 S43161,CZ-11 Y3 Stage 4,rocket stage,,China,2018-01-19,2018,2018-008,524,1040,98.27
 S43169,Weina-1 01 weixing,dead satellite,,China,2018-01-25,2018,2018-011,559,564,35
-S43175,SES-14,dead satellite,,Brazil,2018-01-25,2018,2018-012,35781,35792,0.02
 S43176,Ariane 5 L5101 ESC-A,rocket stage,,France,2018-01-25,2018,2018-012,312,39245,21.47
 S43177,Sylda 5A,part or cover,,France,2018-01-25,2018,2018-012,277,27673,21
 S43179,Falcon 9-050 Stage 2,rocket stage,,United States,2018-01-31,2018,2018-013,192,32129,24.15
@@ -14426,10 +14338,6 @@ S43213,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,767,844,98.7
 S43214,deb FY-1C,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,765,843,98.71
 S43227,Centaur AV-077,rocket stage,,United States,2018-03-01,2018,2018-022,7583,35007,10.57
 S43229,PODSAT,dead satellite,,United States,2018-03-06,2018,2018-023,192,6801,26.83
-S43231,O3b M015,dead satellite,,United Kingdom,2018-03-09,2018,2018-024,8061,8069,0.05
-S43232,O3b M016,dead satellite,,United Kingdom,2018-03-09,2018,2018-024,8061,8069,0.06
-S43233,O3b M014,dead satellite,,United Kingdom,2018-03-09,2018,2018-024,8061,8070,0.06
-S43234,O3b M013,dead satellite,,United Kingdom,2018-03-09,2018,2018-024,8064,8067,0.06
 S43235,Fregat-MT No. 133-06,rocket stage,,Russia,2018-03-09,2018,2018-024,7657,7684,0.08
 S43236,Ludi Kancha Weixing si hao,dead satellite,,China,2018-03-17,2018,2018-025,307,309,97.63
 S43241,GSAT-6A,dead satellite,,India,2018-03-29,2018,2018-027,26192,36150,3.66
@@ -14541,7 +14449,6 @@ S43429,CZ-4B sep motor cover,part or cover,,China,2016-06-29,2016,2016-043,579,8
 S43430,CZ-4B sep motor cover,part or cover,,China,2017-06-15,2017,2017-034,487,654,42.99
 S43431,CZ-4B sep motor cover,part or cover,,China,2017-06-15,2017,2017-034,470,618,43.08
 S43433,Briz-M No. 99563,rocket stage,,Russia,2018-04-18,2018,2018-037,35751,41778,8.69
-S43435,TESS,dead satellite,,United States,2018-04-18,2018,2018-038,119093,364454,56.23
 S43438,Briz-KM No. 72523,rocket stage,,Russia,2018-04-25,2018,2018-039,371,558,98.71
 S43445,USA 285,dead satellite,,United States,2018-04-14,2018,2018-036,35231,35325,7.58
 S43446,USA 286,dead satellite,,United States,2018-04-14,2018,2018-036,35229,35323,7.57
@@ -14697,10 +14604,6 @@ S44066,Beresheet adapter,part or cover,,United States,2019-02-22,2019,2019-009,3
 S44077,CZ-3B Y44 Stage 3,rocket stage,,China,2019-03-31,2019,2019-017,141,9413,26.8
 S44106,deb Centaur AV-049,fragment,Centaur AV-049,United States,2014-09-17,2014,2014-055,8273,35031,20.43
 S44107,deb Centaur AV-049,fragment,Centaur AV-049,United States,2014-09-17,2014,2014-055,8866,36366,19.18
-S44112,O3b FM20,dead satellite,,United Kingdom,2019-04-04,2019,2019-020,8062,8069,0.05
-S44113,O3b FM19,dead satellite,,United Kingdom,2019-04-04,2019,2019-020,8062,8069,0.05
-S44114,O3b FM17,dead satellite,,United Kingdom,2019-04-04,2019,2019-020,8061,8069,0.06
-S44115,O3b FM18,dead satellite,,United Kingdom,2019-04-04,2019,2019-020,8061,8070,0.05
 S44116,Fregat-MT No. 133-17,rocket stage,,Russia,2019-04-04,2019,2019-020,7664,7689,0.1
 S44205,CZ-3B Y59 Stage 3,rocket stage,,China,2019-04-20,2019,2019-023,150,9492,28.18
 S44230,deb QUASAR 1,fragment,OPS 7837,United States,1976-06-02,1976,1976-050,164,31655,62.71
@@ -14723,7 +14626,6 @@ S44424,Kosmos-2536,dead satellite,,Russia,2019-07-10,2019,2019-039,469,526,97.57
 S44436,IUS-21 SRM-2 debris,fragment,IUS-21 SRM-2,United States,1999-04-09,1999,1999-017,613,35543,28.9
 S44454,Fregat No. 1036,rocket stage,,Russia,2019-07-30,2019,2019-046,1231,39062,63.31
 S44458,Briz-M No. 99566,rocket stage,,Russia,2019-08-05,2019,2019-048,35464,42219,7.43
-S44475,JSAT-144D,dead satellite,,Japan,2019-08-06,2019,2019-049,35781,35792,0.06
 S44477,Ariane 5 L5109 ESC-D,rocket stage,,France,2019-08-06,2019,2019-049,239,25746,4.18
 S44480,Falcon 9-075 Stage 2,rocket stage,,United States,2019-08-06,2019,2019-050,213,17338,26.14
 S44483,Centaur AV-083,rocket stage,,United States,2019-08-08,2019,2019-051,13747,35418,7.51
@@ -14743,7 +14645,6 @@ S44526,deb CZ-3C Y5,fragment,CZ-3C Y5 Stage 3,China,2010-10-31,2010,2010-057,560
 S44527,deb CZ-3C Y5,fragment,CZ-3C Y5 Stage 3,China,2010-10-31,2010,2010-057,586,36044,20.45
 S44531,CZ-4B Y39 Stage 3,rocket stage,,China,2019-09-12,2019,2019-059,428,606,98.69
 S44544,Yuanzheng-1 Y13,rocket stage,,China,2019-09-22,2019,2019-061,22025,22219,54.43
-S44547,Yunhai 1-02 main debris,dead satellite,,China,2019-09-25,2019,2019-063,779,787,98.41
 S44548,CZ-2D Y43 Stage 2,rocket stage,,China,2019-09-25,2019,2019-063,751,759,98.38
 S44549,deb CZ-2D,part or cover,,China,2019-09-25,2019,2019-063,730,786,98.34
 S44553,Fregat No. 111-302,rocket stage,,Russia,2019-09-26,2019,2019-065,2054,38135,63.33
@@ -15061,7 +14962,7 @@ S45843,deb Fregat SBB,fragment,Fregat SBB,Russia,2011-07-18,2011,2011-037,1053,4
 S45847,deb Fregat SBB,fragment,Fregat SBB,Russia,2011-07-18,2011,2011-037,352,1361,51.4
 S45849,deb Fregat SBB,fragment,Fregat SBB,Russia,2011-07-18,2011,2011-037,883,3546,51.29
 S45851,deb Fregat SBB,fragment,Fregat SBB,Russia,2011-07-18,2011,2011-037,802,3628,51.66
-S45855,deb Ariane V42 *,fragment,Ariane H10 V42 main deb,France,1991-03-02,1991,1991-015,250,2181,6.08
+S45855,deb Ariane V42 *,fragment,Ariane H10 V42,France,1991-03-02,1991,1991-015,250,2181,6.08
 S45859,Shiyan 6-02,dead satellite,,China,2020-07-04,2020,2020-043,599,780,98.18
 S45864,CZ-3B Y64 Stage 3,rocket stage,,China,2020-07-09,2020,2020-045,163,12139,28.32
 S45872,deb Fregat SBB,fragment,Fregat SBB,Russia,2011-07-18,2011,2011-037,861,3747,51.44
@@ -15326,7 +15227,7 @@ S48178,deb NOAA 17,fragment,NOAA 17,United States,2002-06-24,2002,2002-032,701,7
 S48179,deb NOAA 17,fragment,NOAA 17,United States,2002-06-24,2002,2002-032,689,744,98.81
 S48183,deb NOAA 17,fragment,NOAA 17,United States,2002-06-24,2002,2002-032,681,694,98.78
 S48184,deb NOAA 17,fragment,NOAA 17,United States,2002-06-24,2002,2002-032,704,721,98.83
-S48260,deb Ariane L01,fragment,Ariane H8 LO1 main deb,European Space Agency,1979-12-24,1979,1979-104,304,9624,23.01
+S48260,deb Ariane L01,fragment,Ariane H8 LO1,European Space Agency,1979-12-24,1979,1979-104,304,9624,23.01
 S48261,* deb Blok-L?,fragment,Blok-ML 27-514,Soviet Union,1980-07-18,1980,1980-063,1164,37356,64.19
 S48262,* deb Blok-L?,fragment,Blok-ML 27-514,Soviet Union,1980-07-18,1980,1980-063,966,38610,63.91
 S48263,deb Kosmos-1247,fragment,Kosmos-1247,Russia,1981-02-19,1981,1981-016,4257,36838,68.34
@@ -15336,16 +15237,16 @@ S48267,deb Kosmos-1375,fragment,Kosmos-1375,Russia,1982-06-06,1982,1982-055,934,
 S48341,CZ-4C Y34 Stage 3,rocket stage,,China,2021-04-30,2021,2021-037,849,1223,63.44
 S48343,deb CAT 03,fragment,CAT 03,European Space Agency,1981-06-19,1981,1981-057,563,28444,10.83
 S48345,deb Kosmos-1481,fragment,Kosmos-1481,Russia,1983-07-08,1983,1983-070,2030,38417,65.54
-S48346,deb Ariane L7,fragment,Ariane H8 L7 main deb,France,1983-10-19,1983,1983-105,539,20353,8.24
+S48346,deb Ariane L7,fragment,Ariane H8 L7,France,1983-10-19,1983,1983-105,539,20353,8.24
 S48347,deb Ariane V10,fragment,Ariane H10 V10,France,1984-08-04,1984,1984-081,1139,37940,6.16
 S48348,deb Ariane V10,fragment,Ariane H10 V10,France,1984-08-04,1984,1984-081,1041,38006,7.11
 S48349,deb DM2-37L SOZ-2,fragment,DM2-37L SOZ-2,Soviet Union,1990-05-19,1990,1990-045,420,10408,65.09
-S48350,deb Ariane V24,fragment,Ariane H10 V24 main deb,France,1988-07-21,1988,1988-063,346,5703,7.25
-S48351,deb Ariane V27,fragment,Ariane H10 V27 main deb,France,1988-12-11,1988,1988-109,456,31051,7.48
-S48352,deb Ariane V41,fragment,Ariane H10 V41 main deb,France,1991-01-15,1991,1991-003,441,21896,7.04
+S48350,deb Ariane V24,fragment,Ariane H10 V24,France,1988-07-21,1988,1988-063,346,5703,7.25
+S48351,deb Ariane V27,fragment,Ariane H10 V27,France,1988-12-11,1988,1988-109,456,31051,7.48
+S48352,deb Ariane V41,fragment,Ariane H10 V41,France,1991-01-15,1991,1991-003,441,21896,7.04
 S48417,deb DM2-37L SOZ-1,fragment,DM2-37L SOZ-1,Soviet Union,1990-05-19,1990,1990-045,397,16608,64.96
 S48418,deb Ariane V85,fragment,Ariane H10-3 V85,France,1996-04-20,1996,1996-022,443,22714,6.12
-S48419,deb Ariane V47,fragment,Ariane H10 V47 main deb,France,1991-10-29,1991,1991-075,445,24406,7.16
+S48419,deb Ariane V47,fragment,Ariane H10 V47,France,1991-10-29,1991,1991-075,445,24406,7.16
 S48421,deb Ariane V89,fragment,Ariane H10-3 V89,France,1996-07-09,1996,1996-040,461,31659,6.39
 S48422,deb Ariane EPS 526,fragment,Ariane 5 L526 EPS,France,2007-10-05,2007,2007-044,409,35426,4.5
 S48518,deb FY-1C *,fragment,Fengyun-1C,China,1999-05-10,1999,1999-025,761,944,99.28
@@ -15455,7 +15356,6 @@ S49261,Cesium Satellite 1,dead satellite,,United States,2021-09-27,2021,2021-088
 S49262,Cesium Satellite 2,dead satellite,,United States,2021-09-27,2021,2021-088,433,446,97.36
 S49264,CuPID,dead satellite,,United States,2021-09-27,2021,2021-088,471,489,97.36
 S49271,deb Fregat SBB,fragment,Fregat SBB,Russia,2011-07-18,2011,2011-037,786,2173,51.63
-S49330,Shi Jian 21,dead satellite,,China,2021-10-24,2021,2021-094,35560,36012,5.57
 S49331,CZ-3B Y83 Stage 3,rocket stage,,China,2021-10-24,2021,2021-094,297,33355,28.36
 S49335,Ariane 5 L5115 ESC-D,rocket stage,,France,2021-10-24,2021,2021-095,275,31933,5.54
 S49337,H-2A F44 Stage 2,rocket stage,,Japan,2021-10-26,2021,2021-096,218,27934,31.83
@@ -15956,8 +15856,6 @@ S54702,Shiyan 20A/B adapter?,part or cover,,China,2022-12-12,2022,2022-169,769,7
 S54744,Sylda 5,part or cover,,France,2022-12-13,2022,2022-170,205,10664,6.32
 S54745,Ariane 5 L5118 ESC-D,rocket stage,,France,2022-12-13,2022,2022-170,207,27275,5.82
 S54753,deb 11S772,fragment,Zenit-2 No. 3-90 Stage 2,Russia,1992-12-25,1992,1992-093,829,841,71.02
-S54755,MP01,dead satellite,,United Kingdom,2022-12-16,2022,2022-174,8055,8076,0.04
-S54756,MP02,dead satellite,,United Kingdom,2022-12-16,2022,2022-174,8058,8073,0.04
 S54757,Falcon 9-193 Stage 2,rocket stage,,United States,2022-12-16,2022,2022-174,2777,6992,9.63
 S54817,deb Kosmos-2566?,part or cover,,Russia,2022-11-30,2022,2022-163,900,904,67.14
 S54881,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,596,718,98.39
@@ -16046,7 +15944,6 @@ S55002,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-15
 S55006,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,808,869,98.82
 S55008,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,823,884,98.85
 S55016,SharedSat 2211,dead satellite,,Bulgaria,2023-01-03,2023,2023-001,423,432,97.29
-S55045,Continuum-1,dead satellite,,Australia,2023-01-03,2023,2023-001,453,465,97.31
 S55056,Vigoride VR-5,dead satellite,,United States,2023-01-03,2023,2023-001,223,231,97.28
 S55113,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1257,1289,90.25
 S55114,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,1249,1294,90.27
@@ -16246,8 +16143,6 @@ S56281,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-15
 S56282,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,768,867,98.85
 S56283,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,579,641,98.57
 S56284,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,610,795,98.5
-S56367,MP04,dead satellite,,United Kingdom,2023-04-28,2023,2023-059,8055,8076,0.04
-S56368,MP03,dead satellite,,United Kingdom,2023-04-28,2023,2023-059,8057,8074,0.04
 S56369,Falcon 9-221 Stage 2,rocket stage,,United States,2023-04-28,2023,2023-059,2764,6997,8.57
 S56373,Falcon Heavy-006 Stage 2,rocket stage,,United States,2023-05-01,2023,2023-060,34514,34641,3.31
 S56437,deb Orbcomm FM36,fragment,Orbcomm D8,United States,1999-12-04,1999,1999-065,746,772,44.94
@@ -16461,8 +16356,6 @@ S58027,deb SNAPSHOT,fragment,Snapshot,United States,1965-04-03,1965,1965-027,124
 S58074,CZ-2D Y77 Stage 2,rocket stage,,China,2023-10-15,2023,2023-159,722,865,98.45
 S58200,CZ-6A Y4 Stage 2,rocket stage,,China,2023-10-31,2023,2023-168,469,552,97.72
 S58202,TH-5 adapter,part or cover,,China,2023-10-31,2023,2023-168,398,398,97.74
-S58346,MP05,dead satellite,,United Kingdom,2023-11-12,2023,2023-175,8055,8076,0.06
-S58347,MP06,dead satellite,,United Kingdom,2023-11-12,2023,2023-175,8057,8073,0.05
 S58348,Falcon 9-274 Stage 2,rocket stage,,United States,2023-11-12,2023,2023-175,2595,7000,9.03
 S58396,deb Meteor (M) 17L,fragment,Meteor,Russia,1970-06-23,1970,1970-047,786,832,81.21
 S58397,deb Meteor (M) 17L,fragment,Meteor,Russia,1970-06-23,1970,1970-047,815,857,81.22
@@ -16519,7 +16412,6 @@ S59396,CZ-2D Y102 Stage 2,rocket stage,,China,2024-04-02,2024,2024-063,417,432,3
 S59454,Delta 389,rocket stage,,United States,2024-04-09,2024,2024-067,36188,37799,5.7
 S59590,Electron 47 Kick Stage,rocket stage,,New Zealand,2024-04-23,2024,2024-077,454,935,97.34
 S59599,Falcon 9-332 Stage 2,rocket stage,,United States,2024-04-28,2024,2024-079,22928,22935,55.23
-S59627,Chang'e-6 Guidao Qi,dead satellite,,China,2024-05-03,2024,2024-083,68,385336,41.9
 S59729,CZ-4C Y50 Stage 3,rocket stage,,China,2024-05-11,2024,2024-089,415,509,97.67
 S59768,Starlink 31826,dead satellite,,United States,2024-05-14,2024,2024-091,289,301,53.13
 S59884,CSSHQ subsatellite 2,dead satellite,,China,2023-12-14,2023,2023-195,588,593,49.99
@@ -16565,7 +16457,6 @@ S60006,deb Meteor-2,fragment,Meteor-2,Russia,1984-07-05,1984,1984-072,880,909,82
 S60007,deb Meteor-2,fragment,Meteor-2,Russia,1984-07-05,1984,1984-072,870,907,82.53
 S60008,deb Meteor-2,fragment,Meteor-2,Russia,1984-07-05,1984,1984-072,841,882,82.51
 S60011,deb DM2-116L SOZ-2,fragment,DM2-116L SOZ-2,Russia,2010-03-01,2010,2010-007,507,18811,64.03
-S60012,TEE-01B,dead satellite,,Iran,2024-06-06,2024,2024-110,519,550,97.57
 S60085,Electron 50 Kick Stage,rocket stage,,New Zealand,2024-06-20,2024,2024-114,474,558,97.91
 S60087,Falcon 9-352 Stage 2,rocket stage,,United States,2024-06-20,2024,2024-115,614,52823,26.58
 S60134,Falcon Heavy-010 Stage 2,rocket stage,,United States,2024-06-25,2024,2024-119,16211,35017,6.22
@@ -17288,7 +17179,6 @@ S64411,deb IS-33e,fragment,Intelsat IS-33e,United States,2016-08-24,2016,2016-05
 S64468,Briz-M No. 88803,rocket stage,,Russia,2025-06-19,2025,2025-131,18837,50480,0.2
 S64471,CZ-3B Y112 Stage 3,rocket stage,,China,2025-06-20,2025,2025-132,238,34305,27.65
 S64499,deb CZ-6A Y2,fragment,"Long March 6A, 2022",China,2022-11-11,2022,2022-151,797,917,98.89
-S64527,Kosmos-2590,dead satellite,,Russia,2025-06-19,2025,2025-131,20497,51109,1.22
 S64629,deb CZ-6A Y21,fragment,"Long March 6A, 2024",China,2024-08-06,2024,2024-140,760,790,88.68
 S64630,deb CZ-6A Y21,fragment,"Long March 6A, 2024",China,2024-08-06,2024,2024-140,739,799,88.53
 S64632,deb CZ-6A Y21,fragment,"Long March 6A, 2024",China,2024-08-06,2024,2024-140,746,843,89.15

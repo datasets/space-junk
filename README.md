@@ -1,10 +1,12 @@
-One in eight tracked pieces of space junk comes from a single missile test. In 2007 China [blew up its own weather satellite](https://orbitaldebris.jsc.nasa.gov/faq/), Fengyun-1C, and 2,100 pieces of it are still up there. This dataset lists every tracked piece of junk circling the Earth, 17,500 of them.
+One in eight tracked pieces of space junk comes from a single missile test. In 2007 China [blew up its own weather satellite](https://orbitaldebris.jsc.nasa.gov/faq/), Fengyun-1C, and 2,100 pieces of it are still up there. This dataset lists every tracked piece of junk circling the Earth, 17,400 of them.
 
 ## What stands out
 
-- **There is one piece of tracked junk for every working satellite:** about 17,500 of each.
+- **There is one piece of tracked junk for every working satellite:** about 17,400 against 17,500.
+- **Nearly twenty years on, six in ten pieces of Fengyun-1C are still up:** 2,125 of 3,587.
 - **Two Chinese rockets have added 1,200 more pieces.** Both were Long March 6As, launched in 2022 and 2024.
 - **A crash in 2009 left 730 pieces that are still in orbit.** An American satellite, Iridium 33, hit a dead Russian one, Kosmos-2251.
+- **America's only nuclear reactor in orbit is falling apart.** Snapshot [ran for 43 days in 1965](https://en.wikipedia.org/wiki/SNAP-10A). Now 281 pieces of it are circling.
 - **Russia and the Soviet Union left the most:** 5,800 pieces, against 5,600 for America and 4,500 for China.
 - **The oldest piece is a grapefruit-sized satellite.** Vanguard I went up in 1958 and is still circling.
 
