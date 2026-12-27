@@ -4,7 +4,7 @@ url: https://datahub.io/core/space-junk
 image: chart.png
 alt: Bar chart of tracked fragments still in orbit by what they broke off, 26 December 2026. China's Fengyun-1C leads with 2,125, then a Long March 6A rocket with 608 and Kosmos-2251 with 603. Source, Jonathan McDowell's GCAT.
 utm_campaign: space_junk
-factcheck: PENDING
+factcheck: independent agent, 27 December 2026
 ---
 
 # Promotion pack: space-junk
