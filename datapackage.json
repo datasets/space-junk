@@ -1,0 +1,548 @@
+{
+  "name": "space-junk",
+  "title": "Space Junk: Every Tracked Piece in Orbit",
+  "description": "One in eight tracked pieces of space junk comes from a single missile test, China's in 2007. Every dead satellite, rocket stage and fragment being tracked around the Earth, with what it broke off, its country and its height, updated weekly.",
+  "keywords": [
+    "space junk",
+    "space debris",
+    "orbital debris data",
+    "how much space junk is there",
+    "Fengyun-1C debris",
+    "dead satellites",
+    "Kessler syndrome",
+    "GCAT"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Jonathan McDowell, General Catalog of Artificial Space Objects",
+      "path": "https://planet4589.org/space/gcat/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "weekly",
+    "maxLagDays": 60,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "objects": {
+          "key": "id",
+          "maxKeyLoss": 0.15
+        },
+        "breakups": {
+          "key": [
+            "broke_up",
+            "launch"
+          ],
+          "maxKeyLoss": 0.2
+        },
+        "countries": {
+          "key": "country",
+          "maxKeyLoss": 0.2
+        },
+        "history": {
+          "key": "date",
+          "maxKeyLoss": 0,
+          "dateField": "date"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "objects",
+      "path": "data/objects.csv",
+      "title": "Every tracked piece of junk in orbit",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "id"
+        ],
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The catalogue's number for the object."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Name of the object."
+          },
+          {
+            "name": "kind",
+            "type": "string",
+            "description": "dead satellite, rocket stage, part or cover, or fragment."
+          },
+          {
+            "name": "broke_off",
+            "type": "string",
+            "description": "For a fragment, the satellite or rocket it came from."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the owner. Soviet objects are listed under the Soviet Union."
+          },
+          {
+            "name": "launch_date",
+            "type": "date",
+            "description": "Day it was launched, UTC; blank if unknown."
+          },
+          {
+            "name": "launch_year",
+            "type": "year",
+            "description": "Year it was launched; blank if unknown."
+          },
+          {
+            "name": "launch",
+            "type": "string",
+            "description": "International number of the launch."
+          },
+          {
+            "name": "lowest_km",
+            "type": "number",
+            "description": "Lowest height of its latest known orbit, kilometres."
+          },
+          {
+            "name": "highest_km",
+            "type": "number",
+            "description": "Greatest height of its latest known orbit, kilometres."
+          },
+          {
+            "name": "tilt_degrees",
+            "type": "number",
+            "description": "Tilt of its orbit to the equator, degrees."
+          }
+        ]
+      }
+    },
+    {
+      "name": "breakups",
+      "path": "data/breakups.csv",
+      "title": "What the fragments came from",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "broke_up",
+          "launch"
+        ],
+        "fields": [
+          {
+            "name": "broke_up",
+            "type": "string",
+            "description": "Satellite or rocket that broke up or shed pieces."
+          },
+          {
+            "name": "launch",
+            "type": "string",
+            "description": "International number of its launch."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of its owner."
+          },
+          {
+            "name": "launch_date",
+            "type": "date",
+            "description": "Day it was launched, UTC."
+          },
+          {
+            "name": "fragments",
+            "type": "integer",
+            "description": "Tracked fragments still in orbit."
+          },
+          {
+            "name": "share_of_junk_percent",
+            "type": "number",
+            "description": "Share of all tracked junk, percent."
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "path": "data/countries.csv",
+      "title": "Junk by country",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country of the owner. Soviet objects are listed under the Soviet Union."
+          },
+          {
+            "name": "objects",
+            "type": "integer",
+            "description": "Pieces of junk."
+          },
+          {
+            "name": "fragments",
+            "type": "integer",
+            "description": "Bits left when something broke up."
+          },
+          {
+            "name": "dead_satellites",
+            "type": "integer",
+            "description": "Satellites that no longer work."
+          },
+          {
+            "name": "rocket_stages",
+            "type": "integer",
+            "description": "Spent rocket stages."
+          },
+          {
+            "name": "parts",
+            "type": "integer",
+            "description": "Covers, clamps and other parts let go on purpose or by accident."
+          }
+        ]
+      }
+    },
+    {
+      "name": "history",
+      "path": "data/history.csv",
+      "title": "How much junk is being tracked, week by week from December 2026",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "date"
+        ],
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Day the catalogue was updated."
+          },
+          {
+            "name": "objects",
+            "type": "integer",
+            "description": "Pieces of junk."
+          },
+          {
+            "name": "fragments",
+            "type": "integer",
+            "description": "Bits left when something broke up."
+          },
+          {
+            "name": "dead_satellites",
+            "type": "integer",
+            "description": "Satellites that no longer work."
+          },
+          {
+            "name": "rocket_stages",
+            "type": "integer",
+            "description": "Spent rocket stages."
+          },
+          {
+            "name": "parts",
+            "type": "integer",
+            "description": "Covers, clamps and other parts let go on purpose or by accident."
+          },
+          {
+            "name": "from_fengyun_1c",
+            "type": "integer",
+            "description": "Fragments of Fengyun-1C, the satellite China shot down in 2007."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "breakups",
+      "title": "One in eight pieces of space junk comes from a single missile test",
+      "description": "Tracked fragments still in orbit, by what they broke off, the eight largest groups, 26 December 2026. China destroyed its weather satellite Fengyun-1C in 2007. Kosmos-2251 crashed into another satellite in 2009.",
+      "resources": [
+        "breakups"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.fragments)",
+            "as": "v"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rk"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rk <= 8"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "broke_up",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 200,
+                  "labelColor": "#111827",
+                  "labelExpr": "datum.label == 'US National Reconnaissance Office' ? 'US spy agency' : datum.label == 'US Space Development Agency' ? 'US Space Dev. Agency' : datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    3000
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.broke_up == 'Fengyun-1C'",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "broke_up",
+                  "type": "nominal",
+                  "title": "Broke off"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Fragments still in orbit",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "broke_up",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 200,
+                  "labelColor": "#111827",
+                  "labelExpr": "datum.label == 'US National Reconnaissance Office' ? 'US spy agency' : datum.label == 'US Space Development Agency' ? 'US Space Dev. Agency' : datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    3000
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",d"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "title": "America, China, Russia and the Soviet Union left nine in ten pieces of space junk",
+      "description": "Tracked junk in orbit by the owner's country, the eight largest, 26 December 2026. Russia and the Soviet Union together left 5,820 pieces, more than America.",
+      "resources": [
+        "countries"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.objects)",
+            "as": "v"
+          },
+          {
+            "window": [
+              {
+                "op": "row_number",
+                "as": "rk"
+              }
+            ],
+            "sort": [
+              {
+                "field": "v",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.rk <= 8"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 200,
+                  "labelColor": "#111827",
+                  "labelExpr": "datum.label == 'US National Reconnaissance Office' ? 'US spy agency' : datum.label == 'US Space Development Agency' ? 'US Space Dev. Agency' : datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    7800
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "datum.country == 'none'",
+                  "value": "#111827"
+                },
+                "value": "#c9ced6"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Pieces of junk",
+                  "format": ",d"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": {
+                  "field": "v",
+                  "op": "max",
+                  "order": "descending"
+                },
+                "axis": {
+                  "title": "",
+                  "ticks": false,
+                  "domain": false,
+                  "labelFontSize": 13,
+                  "labelLimit": 200,
+                  "labelColor": "#111827",
+                  "labelExpr": "datum.label == 'US National Reconnaissance Office' ? 'US spy agency' : datum.label == 'US Space Development Agency' ? 'US Space Dev. Agency' : datum.label"
+                }
+              },
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    7800
+                  ]
+                }
+              },
+              "text": {
+                "field": "v",
+                "type": "quantitative",
+                "format": ",d"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
