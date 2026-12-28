@@ -1,10 +1,10 @@
 broke_up,launch,country,launch_date,fragments,share_of_junk_percent
-Fengyun-1C,1999-025,China,1999-05-10,2125,12.22
+Fengyun-1C,1999-025,China,1999-05-10,2124,12.22
 "Long March 6A, 2022",2022-151,China,2022-11-11,608,3.50
 Kosmos-2251,1993-036,Russia,1993-06-16,603,3.47
-"Long March 6A, 2024",2024-140,China,2024-08-06,571,3.28
-Kosmos-1275,1981-053,Soviet Union,1981-06-04,401,2.31
-NOAA 16,2000-055,United States,2000-09-21,345,1.98
+"Long March 6A, 2024",2024-140,China,2024-08-06,571,3.29
+Kosmos-1275,1981-053,Soviet Union,1981-06-04,400,2.30
+NOAA 16,2000-055,United States,2000-09-21,345,1.99
 Snapshot,1965-027,United States,1965-04-03,281,1.62
 Agena D 6231,1970-025,United States,1970-04-08,259,1.49
 Delta 111,1975-052,United States,1975-06-12,221,1.27
@@ -12,7 +12,7 @@ Delta 126,1976-077,United States,1976-07-29,202,1.16
 Delta 98,1973-086,United States,1973-11-06,192,1.10
 Ablestar 008,1961 OMI,United States,1961-06-29,172,0.99
 Centaur AV-073,2018-079,United States,2018-10-17,164,0.94
-Delta 104,1974-089,United States,1974-11-15,152,0.87
+Delta 104,1974-089,United States,1974-11-15,151,0.87
 Zenit-2 No. 3-90 Stage 2,1992-093,Russia,1992-12-25,150,0.86
 Delta 139,1978-026,United States,1978-03-05,141,0.81
 Iridium 33,1997-051,United States,1997-09-14,126,0.72
@@ -22,7 +22,7 @@ CZ-4B Y1 Stage 3,1999-057,China,1999-10-14,113,0.65
 Kosmos-970,1977-121,Soviet Union,1977-12-21,112,0.64
 Tsiklon-3 82-803 Stage 3,1991-056,Russia,1991-08-15,111,0.64
 Transtage 8,1965-108,United States,1965-12-21,91,0.52
-Centaur AV-049,2014-055,United States,2014-09-17,83,0.48
+Centaur AV-049,2014-055,United States,2014-09-17,82,0.47
 Kosmos-1823,1987-020,Russia,1987-02-20,77,0.44
 Yaogan 50 hao 02 xing,2026-051,China,2026-03-15,77,0.44
 Briz-M No. 88525,2008-011,Russia,2008-03-14,75,0.43
@@ -35,7 +35,7 @@ Kosmos-1375,1982-055,Russia,1982-06-06,58,0.33
 USA 40 PKM,1989-061,United States,1989-08-08,58,0.33
 Briz-M No. 88515,2006-006,Russia,2006-02-28,57,0.33
 Meteor-2,1988-005,Russia,1988-01-30,57,0.33
-Ariane H10 V28,1989-006,France,1989-01-27,56,0.32
+Ariane H10 V28,1989-006,France,1989-01-27,55,0.32
 Kosmos-886,1976-126,Soviet Union,1976-12-27,55,0.32
 Pegasus F05 Stage 4,1994-029,United States,1994-05-19,55,0.32
 Agena D 2706,1969-082,United States,1969-09-30,51,0.29
@@ -86,9 +86,9 @@ Kosmos-1818,1987-011,Russia,1987-02-01,14,0.08
 SEV,1965-063,United States,1965-08-10,14,0.08
 Kosmos-375,1970-091,Soviet Union,1970-10-30,13,0.07
 USA 89 PKM,1992-086,United States,1992-12-02,13,0.07
-Ariane H10 V41,1991-003,France,1991-01-15,12,0.07
 Kosmos-3M 75-120 Stage 2,1981-120,Russia,1981-12-17,12,0.07
 Meteor-2,1980-073,Soviet Union,1980-09-09,12,0.07
+Ariane H10 V41,1991-003,France,1991-01-15,11,0.06
 INTELSAT 805,1998-037,INTELSAT,1998-06-18,11,0.06
 IUS-27 SRM-1,1999-040,United States,1999-07-23,11,0.06
 Meteor,1974-025,Soviet Union,1974-04-24,11,0.06
